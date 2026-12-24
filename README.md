@@ -19,11 +19,15 @@ An end-to-end data analytics and visualization project exploring simulated TikTo
   - *Dot/Lollipop Reach View:* Contrasts average views across categories without cluttering axis labels.
   - *Treemap:* Encodes engagement rate by size and average views by color to surface high-leverage product/category pairs at a glance.
 - **Data Note:** Metrics are based on a simulated 1,000-row beauty dataset built for analytics practice and dashboard prototyping rather than live TikTok API pulls.
+- **Schema Reference:** See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for field types, thresholds, and simulation caveats.
+
 
 ## Repository Structure
 - `README.md` — Project overview, analytical takeaways, and dashboard documentation.
 - `dashboard_preview.png` — Exported widescreen preview of the Tableau dashboard.
 - `tiktok_beauty_dashboard.twb` — Tableau workbook XML definition (requires matching local/linked data source to refresh extracts).
+- `DATA_DICTIONARY.md` — Field definitions, metric rules, and dataset caveats.
+
 
 ## Tools & Stack
 - **Data Prep & Analysis:** Python (`pandas`), macOS Terminal / Jupyter workflow
