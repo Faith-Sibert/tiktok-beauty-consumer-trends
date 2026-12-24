@@ -1,0 +1,1001 @@
+video_id,category,product_type,content_format,routine_steps,views,likes,comments,shares,total_interactions,engagement_rate_pct
+v_0001,Body Care,Body Oil,Dupes,2,44849,2913,114,289,3316,7.39
+v_0002,Makeup,Lip Oil,Dupes,6,40316,3289,200,607,4096,10.16
+v_0003,Haircare,Rosemary Oil,Tutorial,1,198721,9135,418,731,10284,5.18
+v_0004,Body Care,Whipped Scrub,Tutorial,3,212105,10970,860,1036,12866,6.07
+v_0005,Skincare,Barrier Cream,Dupes,5,36475,1664,144,191,1999,5.48
+v_0006,Haircare,Hair Mask,Routine,6,43299,2934,155,498,3587,8.28
+v_0007,Body Care,Whipped Scrub,Review,2,147779,13078,716,1142,14936,10.11
+v_0008,Body Care,Body Butter,Review,4,24938,1550,126,292,1968,7.89
+v_0009,Skincare,Barrier Cream,Dupes,2,42886,4166,184,406,4756,11.09
+v_0010,Makeup,Cream Blush,Tutorial,1,82164,3472,302,416,4190,5.1
+v_0011,Makeup,Tinted Moisturizer,Routine,3,266924,14969,897,1773,17639,6.61
+v_0012,Haircare,Rosemary Oil,Review,6,33324,1241,54,110,1405,4.22
+v_0013,Makeup,Lip Oil,GRWM,5,6667,462,21,83,566,8.49
+v_0014,Haircare,Heat Protectant,Dupes,3,6054,484,47,63,594,9.81
+v_0015,Makeup,Cream Blush,Review,2,14225,807,40,123,970,6.82
+v_0016,Skincare,Exfoliating Toner,Review,1,13265,417,31,57,505,3.81
+v_0017,Makeup,Tinted Moisturizer,Review,2,59815,1814,88,255,2157,3.61
+v_0018,Skincare,Under-Eye Patches,Routine,1,15591,487,23,71,581,3.73
+v_0019,Haircare,Heat Protectant,Review,2,29332,1838,162,329,2329,7.94
+v_0020,Makeup,Tinted Moisturizer,Dupes,5,26734,2736,126,439,3301,12.35
+v_0021,Body Care,Body Butter,Routine,1,41247,3301,118,431,3850,9.33
+v_0022,Makeup,Cream Blush,GRWM,1,408095,15299,1058,2392,18749,4.59
+v_0023,Haircare,Rosemary Oil,Routine,4,172911,13188,1181,1949,16318,9.44
+v_0024,Haircare,Rosemary Oil,GRWM,2,74680,6700,0,800,7500,10.04
+v_0025,Body Care,Body Butter,Routine,3,40162,1094,50,168,1312,3.27
+v_0026,Skincare,Exfoliating Toner,Dupes,1,41639,2834,260,343,3437,8.25
+v_0027,Makeup,Cream Blush,GRWM,2,111979,9433,764,1625,11822,10.56
+v_0028,Skincare,Barrier Cream,Dupes,3,156282,12438,1088,2354,15880,10.16
+v_0029,Skincare,Under-Eye Patches,Routine,5,22474,687,59,136,882,3.92
+v_0030,Body Care,Whipped Scrub,Tutorial,3,76682,5020,384,841,6245,8.14
+v_0031,Body Care,Whipped Scrub,Dupes,4,5213,189,11,26,226,4.34
+v_0032,Haircare,Hair Mask,Routine,4,96300,5043,269,787,6099,6.33
+v_0033,Skincare,Hydrating Serum,Review,2,196967,15179,1138,1345,17662,8.97
+v_0034,Makeup,Cream Blush,GRWM,2,50813,3675,286,468,4429,8.72
+v_0035,Makeup,Tubing Mascara,GRWM,3,775672,49865,4512,4989,59366,7.65
+v_0036,Skincare,Barrier Cream,Tutorial,1,23258,1599,113,116,1828,7.86
+v_0037,Skincare,Under-Eye Patches,Tutorial,5,97020,7142,367,1284,8793,9.06
+v_0038,Makeup,Lip Oil,GRWM,4,69803,6554,423,1136,8113,11.62
+v_0039,Skincare,Barrier Cream,Routine,2,64191,4598,321,590,5509,8.58
+v_0040,Body Care,Whipped Scrub,GRWM,3,63031,5400,345,574,6319,10.03
+v_0041,Makeup,Tinted Moisturizer,Routine,2,84056,5555,466,866,6887,8.19
+v_0042,Haircare,Heat Protectant,Routine,4,220212,13207,917,1602,15726,7.14
+v_0043,Body Care,Body Oil,Routine,5,438475,23437,892,4110,28439,6.49
+v_0044,Skincare,Under-Eye Patches,Review,1,72917,3520,257,703,4480,6.14
+v_0045,Haircare,Hair Mask,GRWM,3,211063,11256,791,1217,13264,6.28
+v_0046,Haircare,Heat Protectant,Tutorial,1,29369,1110,102,114,1326,4.51
+v_0047,Makeup,Tinted Moisturizer,Dupes,3,197945,12539,796,1363,14698,7.43
+v_0048,Skincare,Under-Eye Patches,Dupes,2,27158,1984,143,169,2296,8.45
+v_0049,Body Care,Body Oil,GRWM,3,301902,28167,1847,3416,33430,11.07
+v_0050,Skincare,Under-Eye Patches,Dupes,3,1294756,91788,6166,6728,104682,8.09
+v_0051,Skincare,Hydrating Serum,Tutorial,2,62398,4630,177,379,5186,8.31
+v_0052,Skincare,Exfoliating Toner,GRWM,3,4229,396,34,39,469,11.09
+v_0053,Body Care,Whipped Scrub,Dupes,5,35865,2436,218,219,2873,8.01
+v_0054,Body Care,Body Oil,Routine,5,362739,23708,1601,3716,29025,8.0
+v_0055,Body Care,Body Oil,Dupes,1,150091,9768,695,849,11312,7.54
+v_0056,Body Care,Whipped Scrub,Review,3,101072,8001,304,1355,9660,9.56
+v_0057,Makeup,Cream Blush,Tutorial,6,271378,16910,1263,1732,19905,7.33
+v_0058,Makeup,Cream Blush,GRWM,4,137282,6642,432,595,7669,5.59
+v_0059,Skincare,Exfoliating Toner,Routine,2,356127,21318,1590,1482,24390,6.85
+v_0060,Skincare,Exfoliating Toner,Routine,4,241651,20510,766,3113,24389,10.09
+v_0061,Body Care,Body Oil,Routine,1,528718,26297,2127,2780,31204,5.9
+v_0062,Makeup,Cream Blush,Routine,1,116592,7308,382,957,8647,7.42
+v_0063,Makeup,Lip Oil,Routine,4,237242,14890,1127,1282,17299,7.29
+v_0064,Body Care,Body Oil,GRWM,4,49057,2561,193,500,3254,6.63
+v_0065,Makeup,Cream Blush,Dupes,5,33460,2576,132,231,2939,8.78
+v_0066,Makeup,Cream Blush,Review,3,672527,19813,1299,2526,23638,3.51
+v_0067,Makeup,Cream Blush,Tutorial,6,96864,4245,365,738,5348,5.52
+v_0068,Skincare,Barrier Cream,Dupes,3,208219,18290,1337,1874,21501,10.33
+v_0069,Skincare,Exfoliating Toner,GRWM,5,85893,6578,265,686,7529,8.77
+v_0070,Makeup,Tinted Moisturizer,GRWM,1,34116,2158,140,379,2677,7.85
+v_0071,Skincare,Hydrating Serum,Review,1,74182,4792,250,479,5521,7.44
+v_0072,Makeup,Cream Blush,Review,5,472972,25463,1873,1819,29155,6.16
+v_0073,Haircare,Rosemary Oil,Routine,6,150514,8544,596,1010,10150,6.74
+v_0074,Skincare,Exfoliating Toner,Dupes,6,7904,613,24,48,685,8.67
+v_0075,Skincare,Under-Eye Patches,Review,2,55281,2349,168,421,2938,5.31
+v_0076,Skincare,Exfoliating Toner,Dupes,1,741909,55063,4249,7905,67217,9.06
+v_0077,Skincare,Exfoliating Toner,GRWM,6,55385,3547,299,516,4362,7.88
+v_0078,Body Care,Whipped Scrub,Tutorial,4,7040,187,8,19,214,3.04
+v_0079,Makeup,Tinted Moisturizer,Routine,2,856803,32195,1804,5189,39188,4.57
+v_0080,Body Care,Body Butter,Review,5,177568,13814,874,2186,16874,9.5
+v_0081,Body Care,Body Oil,Review,6,66768,4003,189,321,4513,6.76
+v_0082,Makeup,Lip Oil,Tutorial,2,45123,1413,89,257,1759,3.9
+v_0083,Haircare,Hair Mask,Routine,5,298659,8242,343,1204,9789,3.28
+v_0084,Skincare,Under-Eye Patches,Routine,5,36150,1917,81,316,2314,6.4
+v_0085,Skincare,Hydrating Serum,Routine,4,325375,24587,1986,2702,29275,9.0
+v_0086,Skincare,Under-Eye Patches,Routine,4,147983,7380,391,655,8426,5.69
+v_0087,Body Care,Body Oil,GRWM,2,100517,9484,733,1455,11672,11.61
+v_0088,Makeup,Cream Blush,GRWM,6,88360,6486,264,1134,7884,8.92
+v_0089,Skincare,Exfoliating Toner,Routine,6,58252,3477,252,427,4156,7.13
+v_0090,Makeup,Lip Oil,Review,6,284740,8722,540,680,9942,3.49
+v_0091,Skincare,Barrier Cream,Routine,5,23743,1551,139,282,1972,8.31
+v_0092,Body Care,Body Butter,Routine,1,8879,428,36,42,506,5.7
+v_0093,Makeup,Tubing Mascara,Dupes,3,162555,13031,811,1561,15403,9.48
+v_0094,Makeup,Lip Oil,Routine,3,166144,6534,495,994,8023,4.83
+v_0095,Skincare,Hydrating Serum,Tutorial,6,136532,8230,387,655,9272,6.79
+v_0096,Makeup,Tubing Mascara,Dupes,4,124249,9970,675,768,11413,9.19
+v_0097,Makeup,Tubing Mascara,GRWM,4,48209,3165,135,247,3547,7.36
+v_0098,Skincare,Barrier Cream,Routine,1,203562,12066,770,2257,15093,7.41
+v_0099,Skincare,Barrier Cream,GRWM,5,68925,4538,215,500,5253,7.62
+v_0100,Haircare,Hair Mask,Routine,3,38822,1746,150,255,2151,5.54
+v_0101,Haircare,Heat Protectant,Routine,1,48754,4073,247,752,5072,10.4
+v_0102,Body Care,Body Oil,GRWM,6,1011385,84958,6382,13607,104947,10.38
+v_0103,Skincare,Hydrating Serum,GRWM,2,7666,424,26,60,510,6.65
+v_0104,Haircare,Hair Mask,Review,1,140046,8788,475,1199,10462,7.47
+v_0105,Body Care,Body Oil,Dupes,1,8243,501,23,56,580,7.04
+v_0106,Body Care,Body Butter,Routine,3,63532,2278,198,315,2791,4.39
+v_0107,Makeup,Tubing Mascara,Tutorial,1,41618,2820,250,556,3626,8.71
+v_0108,Skincare,Hydrating Serum,Routine,6,4863,126,6,21,153,3.15
+v_0109,Skincare,Exfoliating Toner,Tutorial,4,121267,8059,682,1038,9779,8.06
+v_0110,Haircare,Hair Mask,Routine,2,44621,2270,136,249,2655,5.95
+v_0111,Makeup,Tinted Moisturizer,Review,1,4774,253,9,43,305,6.39
+v_0112,Skincare,Under-Eye Patches,Dupes,3,217823,16757,1145,1494,19396,8.9
+v_0113,Skincare,Barrier Cream,GRWM,1,472365,35980,1666,6616,44262,9.37
+v_0114,Makeup,Tubing Mascara,Tutorial,6,507454,20611,996,2103,23710,4.67
+v_0115,Skincare,Under-Eye Patches,Routine,2,116616,7596,600,1217,9413,8.07
+v_0116,Haircare,Hair Mask,Review,3,77643,4497,224,734,5455,7.03
+v_0117,Body Care,Body Oil,Dupes,1,411105,20039,1836,2651,24526,5.97
+v_0118,Body Care,Whipped Scrub,Dupes,1,651543,46122,3342,4212,53676,8.24
+v_0119,Makeup,Cream Blush,GRWM,2,319221,29027,2575,5194,36796,11.53
+v_0120,Makeup,Cream Blush,Tutorial,1,21504,1686,129,205,2020,9.39
+v_0121,Makeup,Tubing Mascara,Dupes,5,95011,7652,693,869,9214,9.7
+v_0122,Makeup,Tubing Mascara,Tutorial,6,129492,4179,256,592,5027,3.88
+v_0123,Skincare,Under-Eye Patches,Review,6,6957,421,30,54,505,7.26
+v_0124,Makeup,Cream Blush,Dupes,2,134614,11618,766,1762,14146,10.51
+v_0125,Skincare,Under-Eye Patches,Review,5,1404075,88671,8394,8230,105295,7.5
+v_0126,Makeup,Tinted Moisturizer,Tutorial,4,168033,10728,519,1404,12651,7.53
+v_0127,Skincare,Exfoliating Toner,Tutorial,1,496549,28464,2114,5353,35931,7.24
+v_0128,Skincare,Under-Eye Patches,Tutorial,1,92762,4644,399,375,5418,5.84
+v_0129,Skincare,Hydrating Serum,Review,4,66491,3047,170,371,3588,5.4
+v_0130,Makeup,Tinted Moisturizer,Dupes,3,120049,4938,414,712,6064,5.05
+v_0131,Skincare,Under-Eye Patches,Routine,1,25322,1426,88,270,1784,7.05
+v_0132,Haircare,Heat Protectant,Review,6,20891,1229,56,171,1456,6.97
+v_0133,Makeup,Cream Blush,Dupes,5,379343,31139,2159,5196,38494,10.15
+v_0134,Skincare,Exfoliating Toner,GRWM,4,435411,22311,1294,2087,25692,5.9
+v_0135,Makeup,Tinted Moisturizer,Dupes,6,20162,1608,61,188,1857,9.21
+v_0136,Skincare,Under-Eye Patches,GRWM,6,257403,26242,1087,5005,32334,12.56
+v_0137,Haircare,Rosemary Oil,Review,6,65313,3588,173,646,4407,6.75
+v_0138,Makeup,Lip Oil,Review,2,113749,6279,497,840,7616,6.7
+v_0139,Body Care,Whipped Scrub,Review,6,133024,8075,706,1018,9799,7.37
+v_0140,Skincare,Exfoliating Toner,Review,4,266374,23278,1612,2958,27848,10.45
+v_0141,Makeup,Cream Blush,Review,5,81433,2917,128,239,3284,4.03
+v_0142,Makeup,Tubing Mascara,Review,6,457353,26934,1792,4714,33440,7.31
+v_0143,Haircare,Heat Protectant,Review,1,109342,4638,390,760,5788,5.29
+v_0144,Makeup,Cream Blush,Review,3,164627,7298,600,940,8838,5.37
+v_0145,Makeup,Tinted Moisturizer,Dupes,1,24754,1761,93,183,2037,8.23
+v_0146,Skincare,Exfoliating Toner,Review,2,1210152,91243,4027,10492,105762,8.74
+v_0147,Skincare,Hydrating Serum,Dupes,3,134696,13495,1223,1179,15897,11.8
+v_0148,Makeup,Tubing Mascara,Tutorial,6,184775,11377,994,1806,14177,7.67
+v_0149,Makeup,Tubing Mascara,Tutorial,6,9039,445,17,60,522,5.77
+v_0150,Skincare,Barrier Cream,GRWM,3,25097,2971,241,282,3494,13.92
+v_0151,Haircare,Hair Mask,Dupes,2,365583,23042,974,3418,27434,7.5
+v_0152,Haircare,Hair Mask,Routine,4,106187,4632,189,898,5719,5.39
+v_0153,Skincare,Barrier Cream,GRWM,6,6076,246,20,22,288,4.74
+v_0154,Makeup,Cream Blush,Dupes,6,282032,25268,1809,3371,30448,10.8
+v_0155,Skincare,Under-Eye Patches,GRWM,2,36065,3048,191,412,3651,10.12
+v_0156,Body Care,Whipped Scrub,Tutorial,2,458040,40948,3904,3981,48833,10.66
+v_0157,Skincare,Exfoliating Toner,Dupes,5,65239,3071,269,422,3762,5.77
+v_0158,Body Care,Whipped Scrub,Tutorial,2,95427,7159,295,1084,8538,8.95
+v_0159,Body Care,Body Oil,Dupes,2,338622,23835,1779,2216,27830,8.22
+v_0160,Body Care,Whipped Scrub,Tutorial,1,22771,1587,127,139,1853,8.14
+v_0161,Skincare,Barrier Cream,GRWM,3,20117,842,60,152,1054,5.24
+v_0162,Haircare,Hair Mask,Tutorial,3,56645,4496,423,487,5406,9.54
+v_0163,Skincare,Exfoliating Toner,GRWM,4,214341,18786,1388,2656,22830,10.65
+v_0164,Skincare,Barrier Cream,Routine,2,12963,697,29,102,828,6.39
+v_0165,Makeup,Tubing Mascara,GRWM,5,8363,654,33,118,805,9.63
+v_0166,Makeup,Tubing Mascara,Review,5,213382,8636,756,1421,10813,5.07
+v_0167,Haircare,Hair Mask,Dupes,3,33394,2057,196,353,2606,7.8
+v_0168,Haircare,Heat Protectant,Routine,2,43919,2033,85,300,2418,5.51
+v_0169,Skincare,Barrier Cream,Tutorial,4,6543,145,6,19,170,2.6
+v_0170,Haircare,Heat Protectant,Dupes,5,30252,2551,211,307,3069,10.14
+v_0171,Skincare,Hydrating Serum,Dupes,3,72415,6575,262,772,7609,10.51
+v_0172,Makeup,Cream Blush,Tutorial,2,245117,10080,418,1272,11770,4.8
+v_0173,Skincare,Barrier Cream,Review,4,26833,1624,144,141,1909,7.11
+v_0174,Haircare,Heat Protectant,Routine,3,630702,29628,2636,3855,36119,5.73
+v_0175,Skincare,Hydrating Serum,Tutorial,3,30034,1749,159,213,2121,7.06
+v_0176,Skincare,Barrier Cream,Review,3,30091,1358,99,100,1557,5.17
+v_0177,Makeup,Lip Oil,Dupes,2,539590,29281,1676,3179,34136,6.33
+v_0178,Haircare,Rosemary Oil,Routine,5,96269,6962,624,1120,8706,9.04
+v_0179,Haircare,Rosemary Oil,Routine,3,35681,1867,102,268,2237,6.27
+v_0180,Body Care,Whipped Scrub,GRWM,3,59774,6086,328,1054,7468,12.49
+v_0181,Haircare,Heat Protectant,Routine,4,424639,24401,2081,3199,29681,6.99
+v_0182,Haircare,Hair Mask,GRWM,3,491916,26630,2094,4755,33479,6.81
+v_0183,Makeup,Cream Blush,Dupes,1,25290,2226,207,387,2820,11.15
+v_0184,Skincare,Under-Eye Patches,GRWM,6,69206,5884,255,472,6611,9.55
+v_0185,Body Care,Whipped Scrub,Dupes,1,82224,6994,635,1291,8920,10.85
+v_0186,Body Care,Body Butter,Tutorial,4,20290,1528,109,111,1748,8.62
+v_0187,Makeup,Tinted Moisturizer,Dupes,2,68024,3842,310,586,4738,6.97
+v_0188,Skincare,Exfoliating Toner,Review,2,73638,3648,348,640,4636,6.3
+v_0189,Body Care,Whipped Scrub,GRWM,1,321989,22163,1288,2448,25899,8.04
+v_0190,Skincare,Under-Eye Patches,Tutorial,6,351390,11028,908,1650,13586,3.87
+v_0191,Haircare,Rosemary Oil,GRWM,3,47669,3050,236,366,3652,7.66
+v_0192,Skincare,Exfoliating Toner,Dupes,3,55374,5308,429,409,6146,11.1
+v_0193,Skincare,Exfoliating Toner,Dupes,5,173439,12586,1165,947,14698,8.47
+v_0194,Haircare,Hair Mask,GRWM,1,34175,1562,127,138,1827,5.35
+v_0195,Skincare,Under-Eye Patches,Dupes,4,157193,6638,283,592,7513,4.78
+v_0196,Skincare,Barrier Cream,GRWM,3,65233,6361,302,934,7597,11.65
+v_0197,Makeup,Tinted Moisturizer,Routine,4,20739,1103,102,148,1353,6.52
+v_0198,Haircare,Heat Protectant,Tutorial,1,21081,951,86,116,1153,5.47
+v_0199,Skincare,Under-Eye Patches,Tutorial,6,479825,22593,2238,3690,28521,5.94
+v_0200,Skincare,Hydrating Serum,Routine,2,59674,1692,67,131,1890,3.17
+v_0201,Body Care,Whipped Scrub,Tutorial,5,616899,48027,2832,5022,55881,9.06
+v_0202,Haircare,Hair Mask,Tutorial,5,37507,1750,146,295,2191,5.84
+v_0203,Makeup,Lip Oil,Dupes,3,106784,9937,812,1812,12561,11.76
+v_0204,Skincare,Exfoliating Toner,GRWM,1,1640448,123126,4840,14654,142620,8.69
+v_0205,Skincare,Exfoliating Toner,Routine,2,18498,1445,105,118,1668,9.02
+v_0206,Skincare,Barrier Cream,Dupes,5,6203,459,21,78,558,9.0
+v_0207,Skincare,Hydrating Serum,Tutorial,6,389480,28093,1747,4747,34587,8.88
+v_0208,Body Care,Body Oil,Tutorial,6,24963,1559,83,201,1843,7.38
+v_0209,Skincare,Hydrating Serum,Review,2,71188,4815,180,465,5460,7.67
+v_0210,Makeup,Lip Oil,Routine,4,34143,2040,84,158,2282,6.68
+v_0211,Body Care,Body Oil,Tutorial,1,103633,5193,472,745,6410,6.19
+v_0212,Makeup,Tubing Mascara,Routine,5,21254,1915,148,332,2395,11.27
+v_0213,Skincare,Under-Eye Patches,Routine,3,57877,2253,208,347,2808,4.85
+v_0214,Haircare,Hair Mask,Tutorial,5,131237,7037,457,783,8277,6.31
+v_0215,Body Care,Body Butter,Review,5,19716,1039,65,160,1264,6.41
+v_0216,Body Care,Whipped Scrub,Routine,6,29434,1819,103,308,2230,7.58
+v_0217,Skincare,Exfoliating Toner,GRWM,3,46556,2977,216,383,3576,7.68
+v_0218,Skincare,Barrier Cream,Review,3,11413,652,39,116,807,7.07
+v_0219,Haircare,Hair Mask,Tutorial,4,42221,2214,0,258,2472,5.85
+v_0220,Makeup,Lip Oil,Review,1,85343,2404,199,270,2873,3.37
+v_0221,Skincare,Barrier Cream,Dupes,1,43503,3038,273,438,3749,8.62
+v_0222,Makeup,Lip Oil,Routine,4,51391,1724,93,235,2052,3.99
+v_0223,Body Care,Body Butter,Dupes,5,71263,2957,202,565,3724,5.23
+v_0224,Haircare,Rosemary Oil,Dupes,4,31180,2135,113,305,2553,8.19
+v_0225,Skincare,Exfoliating Toner,Dupes,5,179581,13401,542,1676,15619,8.7
+v_0226,Haircare,Rosemary Oil,Dupes,2,472963,37189,2955,4496,44640,9.44
+v_0227,Skincare,Barrier Cream,Review,3,39987,2406,175,350,2931,7.33
+v_0228,Makeup,Tubing Mascara,Routine,4,137415,2924,240,346,3510,2.55
+v_0229,Makeup,Tinted Moisturizer,Dupes,3,53557,2617,106,409,3132,5.85
+v_0230,Skincare,Barrier Cream,Tutorial,1,117610,9963,980,1205,12148,10.33
+v_0231,Skincare,Under-Eye Patches,Tutorial,1,559900,21701,1966,2428,26095,4.66
+v_0232,Makeup,Lip Oil,Routine,6,141670,9535,583,1331,11449,8.08
+v_0233,Haircare,Heat Protectant,Dupes,4,7292,436,38,34,508,6.97
+v_0234,Makeup,Lip Oil,GRWM,2,131952,10017,482,1434,11933,9.04
+v_0235,Haircare,Rosemary Oil,Review,2,363205,16476,1271,2100,19847,5.46
+v_0236,Haircare,Heat Protectant,Review,1,54826,3393,309,440,4142,7.55
+v_0237,Makeup,Lip Oil,Routine,6,266819,15452,1278,2384,19114,7.16
+v_0238,Body Care,Body Butter,Tutorial,1,29817,1326,118,227,1671,5.6
+v_0239,Skincare,Exfoliating Toner,Tutorial,5,10602,396,25,67,488,4.6
+v_0240,Skincare,Barrier Cream,GRWM,2,87862,6582,564,774,7920,9.01
+v_0241,Haircare,Hair Mask,Routine,3,7455,237,20,28,285,3.82
+v_0242,Body Care,Whipped Scrub,Routine,2,53546,3180,144,518,3842,7.18
+v_0243,Skincare,Exfoliating Toner,Tutorial,5,389607,40091,1635,5412,47138,12.1
+v_0244,Makeup,Lip Oil,Review,1,6108,456,39,69,564,9.23
+v_0245,Makeup,Cream Blush,Dupes,3,13859,1099,84,159,1342,9.68
+v_0246,Haircare,Heat Protectant,Tutorial,2,19117,966,68,166,1200,6.28
+v_0247,Makeup,Cream Blush,Dupes,2,67352,2578,235,246,3059,4.54
+v_0248,Makeup,Lip Oil,GRWM,2,45459,2301,168,308,2777,6.11
+v_0249,Makeup,Lip Oil,GRWM,6,450844,42695,2485,3782,48962,10.86
+v_0250,Makeup,Tinted Moisturizer,Routine,3,252876,10249,631,1253,12133,4.8
+v_0251,Body Care,Whipped Scrub,Routine,3,139226,5688,428,898,7014,5.04
+v_0252,Haircare,Rosemary Oil,Dupes,3,88373,5664,491,789,6944,7.86
+v_0253,Makeup,Lip Oil,GRWM,6,121930,6423,453,762,7638,6.26
+v_0254,Skincare,Under-Eye Patches,Routine,3,23847,831,53,143,1027,4.31
+v_0255,Skincare,Exfoliating Toner,Routine,3,222877,12165,946,1958,15069,6.76
+v_0256,Body Care,Body Oil,GRWM,2,17229,950,76,130,1156,6.71
+v_0257,Haircare,Heat Protectant,GRWM,2,216640,12763,1087,2357,16207,7.48
+v_0258,Skincare,Under-Eye Patches,GRWM,1,341801,19530,0,2429,21959,6.42
+v_0259,Skincare,Hydrating Serum,Review,4,96194,6081,492,1007,7580,7.88
+v_0260,Makeup,Tubing Mascara,Review,1,58158,2920,195,270,3385,5.82
+v_0261,Skincare,Hydrating Serum,Review,2,123057,6411,255,670,7336,5.96
+v_0262,Haircare,Heat Protectant,Review,2,2500,160,12,18,190,7.6
+v_0263,Skincare,Hydrating Serum,Dupes,2,108330,7779,586,628,8993,8.3
+v_0264,Skincare,Under-Eye Patches,Tutorial,5,63110,3086,211,413,3710,5.88
+v_0265,Haircare,Hair Mask,Review,4,68472,3982,355,404,4741,6.92
+v_0266,Skincare,Hydrating Serum,Dupes,6,183229,14484,811,2224,17519,9.56
+v_0267,Skincare,Under-Eye Patches,Dupes,3,66357,4520,218,430,5168,7.79
+v_0268,Skincare,Under-Eye Patches,Dupes,6,16610,1200,68,104,1372,8.26
+v_0269,Skincare,Hydrating Serum,GRWM,1,60851,3525,213,662,4400,7.23
+v_0270,Skincare,Barrier Cream,Tutorial,4,79843,3249,247,480,3976,4.98
+v_0271,Skincare,Exfoliating Toner,GRWM,5,84916,6883,616,1310,8809,10.37
+v_0272,Skincare,Exfoliating Toner,Review,4,90264,5646,441,727,6814,7.55
+v_0273,Skincare,Exfoliating Toner,Dupes,6,282428,22602,1029,1683,25314,8.96
+v_0274,Makeup,Tinted Moisturizer,Review,2,17821,1033,61,148,1242,6.97
+v_0275,Body Care,Body Butter,Routine,1,91896,4969,230,702,5901,6.42
+v_0276,Makeup,Tinted Moisturizer,Tutorial,5,391174,24635,1986,1899,28520,7.29
+v_0277,Skincare,Hydrating Serum,GRWM,1,7669,653,34,116,803,10.47
+v_0278,Makeup,Lip Oil,Routine,5,92368,6601,433,938,7972,8.63
+v_0279,Haircare,Rosemary Oil,Tutorial,5,34167,1874,150,289,2313,6.77
+v_0280,Haircare,Heat Protectant,Dupes,6,45165,4274,324,557,5155,11.41
+v_0281,Skincare,Barrier Cream,GRWM,3,22556,1636,91,246,1973,8.75
+v_0282,Skincare,Exfoliating Toner,Dupes,6,58664,4859,267,491,5617,9.57
+v_0283,Skincare,Exfoliating Toner,Tutorial,2,801013,48324,3546,8905,60775,7.59
+v_0284,Skincare,Barrier Cream,GRWM,3,14133,1034,73,127,1234,8.73
+v_0285,Makeup,Cream Blush,Review,1,15987,693,28,61,782,4.89
+v_0286,Makeup,Tubing Mascara,Review,5,13460,838,78,70,986,7.33
+v_0287,Skincare,Barrier Cream,GRWM,5,690826,76571,5454,12118,94143,13.63
+v_0288,Makeup,Tubing Mascara,Routine,5,40093,1827,124,365,2316,5.78
+v_0289,Makeup,Tubing Mascara,GRWM,5,70733,4863,244,914,6021,8.51
+v_0290,Skincare,Exfoliating Toner,GRWM,2,43321,2860,161,429,3450,7.96
+v_0291,Haircare,Rosemary Oil,Review,1,21424,973,55,188,1216,5.68
+v_0292,Skincare,Exfoliating Toner,Review,6,53869,4171,225,683,5079,9.43
+v_0293,Haircare,Hair Mask,Routine,3,1786407,75767,5374,8648,89789,5.03
+v_0294,Skincare,Under-Eye Patches,Routine,1,446722,20324,0,2979,23303,5.22
+v_0295,Haircare,Heat Protectant,GRWM,6,24129,1041,96,87,1224,5.07
+v_0296,Haircare,Heat Protectant,Dupes,6,169710,9409,914,974,11297,6.66
+v_0297,Haircare,Hair Mask,Routine,3,24810,647,0,78,725,2.92
+v_0298,Haircare,Rosemary Oil,Tutorial,5,7264,448,20,45,513,7.06
+v_0299,Body Care,Body Butter,Review,1,275230,28557,2307,5173,36037,13.09
+v_0300,Makeup,Tubing Mascara,Tutorial,1,330420,15247,1519,3040,19806,5.99
+v_0301,Body Care,Body Butter,Dupes,2,284893,12557,1077,1429,15063,5.29
+v_0302,Skincare,Hydrating Serum,Routine,4,39703,2836,103,431,3370,8.49
+v_0303,Makeup,Cream Blush,Dupes,1,58876,3288,177,418,3883,6.6
+v_0304,Makeup,Tubing Mascara,Routine,1,193822,13908,567,1304,15779,8.14
+v_0305,Haircare,Heat Protectant,GRWM,5,121655,8447,686,905,10038,8.25
+v_0306,Makeup,Lip Oil,Routine,5,43839,1897,136,191,2224,5.07
+v_0307,Makeup,Tinted Moisturizer,Routine,5,8912,462,30,51,543,6.09
+v_0308,Makeup,Lip Oil,GRWM,5,84799,6644,490,692,7826,9.23
+v_0309,Skincare,Exfoliating Toner,GRWM,5,297364,19327,1020,1704,22051,7.42
+v_0310,Skincare,Under-Eye Patches,Tutorial,4,15416,705,51,69,825,5.35
+v_0311,Makeup,Tinted Moisturizer,Review,4,167776,8893,323,1542,10758,6.41
+v_0312,Makeup,Lip Oil,Review,6,112533,3594,277,305,4176,3.71
+v_0313,Skincare,Under-Eye Patches,Tutorial,3,193918,12129,944,1308,14381,7.42
+v_0314,Makeup,Lip Oil,Routine,1,227196,5627,423,750,6800,2.99
+v_0315,Makeup,Lip Oil,Review,5,29649,1317,78,159,1554,5.24
+v_0316,Skincare,Hydrating Serum,Tutorial,2,8937,580,51,80,711,7.96
+v_0317,Makeup,Lip Oil,Dupes,6,36550,2675,219,214,3108,8.5
+v_0318,Body Care,Whipped Scrub,Routine,3,232319,14708,650,2228,17586,7.57
+v_0319,Skincare,Barrier Cream,Routine,6,36149,1942,92,268,2302,6.37
+v_0320,Haircare,Heat Protectant,GRWM,1,29666,2648,0,412,3060,10.31
+v_0321,Haircare,Hair Mask,GRWM,4,6852,570,32,83,685,10.0
+v_0322,Makeup,Lip Oil,GRWM,3,713860,56963,2412,6959,66334,9.29
+v_0323,Skincare,Exfoliating Toner,Dupes,3,213935,18574,836,2105,21515,10.06
+v_0324,Makeup,Cream Blush,Dupes,2,198961,16554,762,1644,18960,9.53
+v_0325,Haircare,Heat Protectant,Review,6,257312,12084,779,1591,14454,5.62
+v_0326,Body Care,Body Oil,Dupes,3,154774,7216,543,563,8322,5.38
+v_0327,Haircare,Rosemary Oil,GRWM,6,53230,4217,193,462,4872,9.15
+v_0328,Makeup,Lip Oil,Routine,3,59107,3674,294,573,4541,7.68
+v_0329,Makeup,Lip Oil,Routine,1,41947,2973,160,258,3391,8.08
+v_0330,Skincare,Hydrating Serum,Tutorial,6,2247127,82663,4739,6893,94295,4.2
+v_0331,Body Care,Body Butter,Dupes,2,150646,8459,415,1261,10135,6.73
+v_0332,Skincare,Barrier Cream,Tutorial,2,40017,2495,206,296,2997,7.49
+v_0333,Body Care,Body Butter,Routine,6,133940,6932,664,1194,8790,6.56
+v_0334,Haircare,Heat Protectant,Tutorial,6,19651,464,29,82,575,2.93
+v_0335,Skincare,Under-Eye Patches,GRWM,6,517031,41348,1535,7447,50330,9.73
+v_0336,Makeup,Cream Blush,Routine,3,30965,685,37,89,811,2.62
+v_0337,Skincare,Exfoliating Toner,Review,5,140282,5493,245,559,6297,4.49
+v_0338,Body Care,Body Oil,GRWM,2,292369,26839,2363,3959,33161,11.34
+v_0339,Skincare,Hydrating Serum,Tutorial,5,120596,10771,419,1503,12693,10.53
+v_0340,Haircare,Hair Mask,Tutorial,4,82686,2700,263,411,3374,4.08
+v_0341,Skincare,Exfoliating Toner,Review,1,74165,3501,257,399,4157,5.61
+v_0342,Haircare,Rosemary Oil,Routine,3,67957,3688,250,297,4235,6.23
+v_0343,Haircare,Rosemary Oil,GRWM,3,34554,3363,302,338,4003,11.58
+v_0344,Makeup,Cream Blush,Dupes,2,40769,2602,96,231,2929,7.18
+v_0345,Body Care,Whipped Scrub,Review,3,500552,22989,1912,2010,26911,5.38
+v_0346,Body Care,Body Butter,Dupes,4,63507,5908,264,1124,7296,11.49
+v_0347,Haircare,Hair Mask,Dupes,1,26330,1695,147,125,1967,7.47
+v_0348,Skincare,Barrier Cream,GRWM,1,37377,3230,210,447,3887,10.4
+v_0349,Makeup,Lip Oil,GRWM,5,305737,14569,560,2624,17753,5.81
+v_0350,Skincare,Under-Eye Patches,Dupes,3,176009,11915,1029,1378,14322,8.14
+v_0351,Makeup,Cream Blush,GRWM,4,151513,6349,246,885,7480,4.94
+v_0352,Skincare,Barrier Cream,Tutorial,4,52325,1833,85,298,2216,4.24
+v_0353,Makeup,Cream Blush,GRWM,4,154102,13612,1096,1439,16147,10.48
+v_0354,Makeup,Tinted Moisturizer,Dupes,3,31678,2265,142,287,2694,8.5
+v_0355,Makeup,Tinted Moisturizer,Tutorial,3,52182,2561,227,433,3221,6.17
+v_0356,Makeup,Tinted Moisturizer,Review,5,258008,11202,797,1736,13735,5.32
+v_0357,Body Care,Whipped Scrub,GRWM,6,227877,14547,1123,2586,18256,8.01
+v_0358,Body Care,Body Butter,Tutorial,2,20405,1229,65,230,1524,7.47
+v_0359,Makeup,Cream Blush,GRWM,5,24048,2018,92,244,2354,9.79
+v_0360,Makeup,Lip Oil,Review,6,84231,834,82,142,1058,1.26
+v_0361,Haircare,Rosemary Oil,Tutorial,1,689672,27571,1175,4012,32758,4.75
+v_0362,Skincare,Barrier Cream,Dupes,5,6062,438,30,68,536,8.84
+v_0363,Skincare,Barrier Cream,GRWM,3,105012,7621,380,1168,9169,8.73
+v_0364,Skincare,Hydrating Serum,Tutorial,6,12224,726,39,121,886,7.25
+v_0365,Body Care,Body Oil,GRWM,4,32060,2495,173,430,3098,9.66
+v_0366,Makeup,Lip Oil,Dupes,6,45535,3071,251,341,3663,8.04
+v_0367,Body Care,Whipped Scrub,Dupes,1,42334,2669,217,395,3281,7.75
+v_0368,Body Care,Body Butter,Routine,1,36536,1915,161,193,2269,6.21
+v_0369,Skincare,Hydrating Serum,Review,6,73819,5330,290,776,6396,8.66
+v_0370,Haircare,Hair Mask,GRWM,4,36467,2101,137,347,2585,7.09
+v_0371,Body Care,Body Butter,Tutorial,4,10925,554,21,97,672,6.15
+v_0372,Skincare,Barrier Cream,Routine,2,201558,11177,932,1412,13521,6.71
+v_0373,Makeup,Lip Oil,Routine,2,194606,16251,845,2076,19172,9.85
+v_0374,Skincare,Exfoliating Toner,Review,5,218847,10683,750,1206,12639,5.78
+v_0375,Skincare,Under-Eye Patches,Dupes,2,9868,837,40,79,956,9.69
+v_0376,Skincare,Barrier Cream,Review,4,107860,7750,686,832,9268,8.59
+v_0377,Haircare,Heat Protectant,Review,2,176094,9297,795,1697,11789,6.69
+v_0378,Makeup,Lip Oil,Review,2,19138,991,86,106,1183,6.18
+v_0379,Makeup,Tubing Mascara,Tutorial,1,74008,3496,140,681,4317,5.83
+v_0380,Body Care,Whipped Scrub,Routine,6,62872,3222,300,317,3839,6.11
+v_0381,Makeup,Lip Oil,Tutorial,6,801945,55491,2790,8709,66990,8.35
+v_0382,Haircare,Rosemary Oil,Dupes,1,892556,68693,3637,9390,81720,9.16
+v_0383,Body Care,Body Oil,Tutorial,3,8403,472,25,76,573,6.82
+v_0384,Makeup,Tinted Moisturizer,Tutorial,4,1871227,67043,3449,9892,80384,4.3
+v_0385,Makeup,Lip Oil,Dupes,3,22252,1162,84,191,1437,6.46
+v_0386,Haircare,Heat Protectant,Routine,5,261679,23044,1185,4250,28479,10.88
+v_0387,Body Care,Body Oil,Dupes,2,258241,17928,1045,2447,21420,8.29
+v_0388,Haircare,Heat Protectant,Dupes,1,20042,1175,87,93,1355,6.76
+v_0389,Skincare,Barrier Cream,Routine,3,138864,10385,933,1132,12450,8.97
+v_0390,Haircare,Heat Protectant,Dupes,4,63590,4990,373,754,6117,9.62
+v_0391,Makeup,Tinted Moisturizer,Routine,2,150336,9039,687,1259,10985,7.31
+v_0392,Skincare,Hydrating Serum,Review,5,98703,5157,230,706,6093,6.17
+v_0393,Makeup,Cream Blush,Dupes,1,346363,23921,1928,3259,29108,8.4
+v_0394,Body Care,Body Butter,GRWM,1,80662,5484,210,647,6341,7.86
+v_0395,Skincare,Exfoliating Toner,Routine,4,58792,1888,95,302,2285,3.89
+v_0396,Makeup,Cream Blush,Dupes,4,304031,21247,831,3350,25428,8.36
+v_0397,Haircare,Heat Protectant,Review,2,155518,9467,699,1450,11616,7.47
+v_0398,Skincare,Exfoliating Toner,Tutorial,2,189351,16332,935,2541,19808,10.46
+v_0399,Makeup,Tinted Moisturizer,GRWM,1,30824,2270,167,398,2835,9.2
+v_0400,Makeup,Cream Blush,Dupes,4,18791,578,34,86,698,3.71
+v_0401,Skincare,Hydrating Serum,Tutorial,3,34960,1885,116,346,2347,6.71
+v_0402,Haircare,Rosemary Oil,Tutorial,1,32628,3142,207,281,3630,11.13
+v_0403,Body Care,Body Oil,GRWM,3,203223,18260,671,2562,21493,10.58
+v_0404,Skincare,Under-Eye Patches,Tutorial,6,260089,10185,654,1671,12510,4.81
+v_0405,Haircare,Rosemary Oil,Routine,2,59774,3690,285,495,4470,7.48
+v_0406,Haircare,Heat Protectant,Routine,6,469862,20407,1351,2093,23851,5.08
+v_0407,Skincare,Exfoliating Toner,Routine,2,433224,13214,555,1889,15658,3.61
+v_0408,Haircare,Heat Protectant,Dupes,2,100350,6390,496,755,7641,7.61
+v_0409,Skincare,Exfoliating Toner,Dupes,2,25123,1857,99,329,2285,9.1
+v_0410,Haircare,Hair Mask,Review,2,566929,12434,480,1495,14409,2.54
+v_0411,Body Care,Whipped Scrub,GRWM,1,67554,3334,158,325,3817,5.65
+v_0412,Body Care,Body Butter,Tutorial,4,86165,4656,308,661,5625,6.53
+v_0413,Skincare,Barrier Cream,Routine,3,47029,2150,122,266,2538,5.4
+v_0414,Haircare,Rosemary Oil,GRWM,5,23001,1717,138,149,2004,8.71
+v_0415,Skincare,Exfoliating Toner,Review,3,10838,345,19,51,415,3.83
+v_0416,Skincare,Exfoliating Toner,Review,3,166496,10785,906,1502,13193,7.92
+v_0417,Skincare,Under-Eye Patches,Dupes,3,26412,1315,72,125,1512,5.72
+v_0418,Body Care,Body Butter,Tutorial,1,3903525,299133,23317,45747,368197,9.43
+v_0419,Skincare,Exfoliating Toner,GRWM,5,17820,761,63,105,929,5.21
+v_0420,Haircare,Rosemary Oil,Routine,1,14263,519,30,85,634,4.45
+v_0421,Body Care,Body Butter,Review,5,141943,8194,337,1001,9532,6.72
+v_0422,Skincare,Barrier Cream,Dupes,6,533977,51268,3586,5361,60215,11.28
+v_0423,Skincare,Hydrating Serum,Dupes,5,79536,6298,579,1126,8003,10.06
+v_0424,Skincare,Barrier Cream,Routine,3,153878,9836,921,1363,12120,7.88
+v_0425,Makeup,Tinted Moisturizer,Dupes,2,6657,467,23,36,526,7.9
+v_0426,Haircare,Rosemary Oil,Tutorial,6,30310,1114,91,192,1397,4.61
+v_0427,Skincare,Hydrating Serum,Review,2,18111,801,47,80,928,5.12
+v_0428,Haircare,Rosemary Oil,Tutorial,3,6226,219,10,35,264,4.24
+v_0429,Skincare,Barrier Cream,Dupes,5,85142,4409,320,660,5389,6.33
+v_0430,Haircare,Hair Mask,Routine,6,3961,252,16,45,313,7.9
+v_0431,Haircare,Hair Mask,Routine,6,13110,447,32,87,566,4.32
+v_0432,Body Care,Whipped Scrub,Dupes,1,36375,2696,237,291,3224,8.86
+v_0433,Body Care,Body Butter,Routine,6,24818,770,45,132,947,3.82
+v_0434,Haircare,Hair Mask,Routine,1,122434,7040,550,796,8386,6.85
+v_0435,Skincare,Exfoliating Toner,Routine,4,108799,4887,290,739,5916,5.44
+v_0436,Skincare,Under-Eye Patches,Dupes,6,233734,22300,850,3167,26317,11.26
+v_0437,Skincare,Under-Eye Patches,Routine,4,194483,11106,680,910,12696,6.53
+v_0438,Makeup,Cream Blush,Dupes,6,322242,30827,2740,2140,35707,11.08
+v_0439,Body Care,Body Oil,Tutorial,3,72948,2876,197,239,3312,4.54
+v_0440,Makeup,Lip Oil,Tutorial,2,108500,5601,254,522,6377,5.88
+v_0441,Haircare,Rosemary Oil,Tutorial,2,142197,5585,415,553,6553,4.61
+v_0442,Skincare,Hydrating Serum,GRWM,3,87917,5736,527,1017,7280,8.28
+v_0443,Body Care,Body Butter,Review,5,43636,2127,197,292,2616,6.0
+v_0444,Skincare,Hydrating Serum,Routine,3,47469,2012,140,335,2487,5.24
+v_0445,Skincare,Under-Eye Patches,Tutorial,5,25265,825,50,148,1023,4.05
+v_0446,Body Care,Body Oil,Dupes,3,126513,5719,424,958,7101,5.61
+v_0447,Haircare,Heat Protectant,Routine,2,64717,974,83,117,1174,1.81
+v_0448,Makeup,Cream Blush,Review,2,30880,1105,99,198,1402,4.54
+v_0449,Skincare,Barrier Cream,Dupes,4,30918,2538,214,405,3157,10.21
+v_0450,Makeup,Lip Oil,Review,6,15161,402,26,67,495,3.26
+v_0451,Skincare,Barrier Cream,Review,6,261057,8315,353,1475,10143,3.89
+v_0452,Haircare,Heat Protectant,GRWM,2,81000,8384,572,1173,10129,12.5
+v_0453,Body Care,Body Butter,Review,3,23822,992,47,141,1180,4.95
+v_0454,Skincare,Exfoliating Toner,Routine,5,209214,11720,494,2227,14441,6.9
+v_0455,Skincare,Barrier Cream,Tutorial,4,35292,2264,151,290,2705,7.66
+v_0456,Skincare,Exfoliating Toner,Tutorial,1,11749,788,58,130,976,8.31
+v_0457,Haircare,Heat Protectant,Dupes,4,275844,12717,1094,984,14795,5.36
+v_0458,Makeup,Tubing Mascara,GRWM,1,36380,2486,202,176,2864,7.87
+v_0459,Body Care,Whipped Scrub,Tutorial,1,42977,1151,102,158,1411,3.28
+v_0460,Makeup,Lip Oil,Routine,4,77152,7062,598,592,8252,10.7
+v_0461,Makeup,Tinted Moisturizer,Review,1,322987,8908,697,1686,11291,3.5
+v_0462,Skincare,Hydrating Serum,Tutorial,3,75060,2646,101,200,2947,3.93
+v_0463,Haircare,Rosemary Oil,Tutorial,4,15385,580,42,90,712,4.63
+v_0464,Skincare,Under-Eye Patches,GRWM,4,148307,6531,294,689,7514,5.07
+v_0465,Makeup,Tinted Moisturizer,Routine,3,38930,2900,118,562,3580,9.2
+v_0466,Body Care,Body Butter,Dupes,1,851114,94346,4296,11148,109790,12.9
+v_0467,Makeup,Tinted Moisturizer,Review,5,73024,3358,288,254,3900,5.34
+v_0468,Haircare,Heat Protectant,Routine,6,4002,130,10,10,150,3.75
+v_0469,Skincare,Hydrating Serum,Review,6,116375,1942,183,272,2397,2.06
+v_0470,Makeup,Lip Oil,Tutorial,5,916188,48026,4348,8739,61113,6.67
+v_0471,Makeup,Tubing Mascara,Routine,3,567330,28760,2485,5259,36504,6.43
+v_0472,Makeup,Lip Oil,Dupes,6,790357,49371,2085,5332,56788,7.19
+v_0473,Skincare,Exfoliating Toner,Dupes,3,19425,1464,128,188,1780,9.16
+v_0474,Skincare,Hydrating Serum,Tutorial,1,239378,14720,1255,1222,17197,7.18
+v_0475,Skincare,Hydrating Serum,Routine,6,28607,1719,150,229,2098,7.33
+v_0476,Skincare,Exfoliating Toner,Routine,2,97888,4730,216,689,5635,5.76
+v_0477,Makeup,Cream Blush,Review,6,13977,488,22,51,561,4.01
+v_0478,Makeup,Lip Oil,Review,3,31641,2080,189,300,2569,8.12
+v_0479,Makeup,Lip Oil,Review,6,30360,1550,77,297,1924,6.34
+v_0480,Makeup,Lip Oil,Dupes,4,235184,18870,1171,1452,21493,9.14
+v_0481,Makeup,Cream Blush,Dupes,3,207095,18061,1102,1730,20893,10.09
+v_0482,Skincare,Barrier Cream,Routine,2,104806,3007,139,310,3456,3.3
+v_0483,Makeup,Lip Oil,Dupes,6,12638,592,22,52,666,5.27
+v_0484,Skincare,Exfoliating Toner,Routine,1,48770,2047,194,186,2427,4.98
+v_0485,Skincare,Exfoliating Toner,Review,3,27724,973,90,149,1212,4.37
+v_0486,Makeup,Tinted Moisturizer,GRWM,3,226518,19718,1715,1593,23026,10.17
+v_0487,Makeup,Lip Oil,Routine,4,338284,19468,1078,3261,23807,7.04
+v_0488,Skincare,Hydrating Serum,Tutorial,2,288746,21812,1030,3735,26577,9.2
+v_0489,Makeup,Cream Blush,Review,4,27398,1711,102,305,2118,7.73
+v_0490,Makeup,Tinted Moisturizer,Dupes,3,2500,179,12,28,219,8.76
+v_0491,Body Care,Whipped Scrub,GRWM,2,7354,637,24,64,725,9.86
+v_0492,Makeup,Tinted Moisturizer,Dupes,2,464221,35565,3022,3003,41590,8.96
+v_0493,Body Care,Body Oil,Routine,5,43407,2361,230,240,2831,6.52
+v_0494,Skincare,Under-Eye Patches,Dupes,2,27558,2541,178,493,3212,11.66
+v_0495,Body Care,Whipped Scrub,Tutorial,2,618751,36642,2058,6506,45206,7.31
+v_0496,Makeup,Lip Oil,Review,4,378779,17918,1108,2191,21217,5.6
+v_0497,Makeup,Tubing Mascara,GRWM,2,75492,4446,179,477,5102,6.76
+v_0498,Makeup,Tubing Mascara,Review,3,49940,3142,171,438,3751,7.51
+v_0499,Makeup,Lip Oil,GRWM,2,61591,5935,372,603,6910,11.22
+v_0500,Makeup,Tubing Mascara,Review,3,98254,5046,324,993,6363,6.48
+v_0501,Body Care,Body Oil,GRWM,5,585406,53501,3726,5344,62571,10.69
+v_0502,Haircare,Hair Mask,Dupes,4,126653,4827,418,560,5805,4.58
+v_0503,Haircare,Heat Protectant,Routine,6,187932,9510,495,1236,11241,5.98
+v_0504,Makeup,Lip Oil,Routine,5,334386,18498,674,1556,20728,6.2
+v_0505,Makeup,Lip Oil,GRWM,1,15985,909,36,111,1056,6.61
+v_0506,Body Care,Body Butter,Tutorial,3,195110,18355,807,3203,22365,11.46
+v_0507,Skincare,Exfoliating Toner,Tutorial,2,49864,2651,186,235,3072,6.16
+v_0508,Haircare,Rosemary Oil,Tutorial,4,2777,133,11,19,163,5.87
+v_0509,Makeup,Tinted Moisturizer,GRWM,2,4598,309,29,40,378,8.22
+v_0510,Skincare,Hydrating Serum,Routine,6,19466,387,30,37,454,2.33
+v_0511,Skincare,Hydrating Serum,Tutorial,2,145887,5784,364,445,6593,4.52
+v_0512,Haircare,Heat Protectant,Review,4,84791,5816,271,627,6714,7.92
+v_0513,Skincare,Barrier Cream,GRWM,1,92937,5347,337,445,6129,6.59
+v_0514,Skincare,Barrier Cream,GRWM,6,923778,55129,2947,6174,64250,6.96
+v_0515,Skincare,Hydrating Serum,Routine,6,14047,1065,94,181,1340,9.54
+v_0516,Skincare,Barrier Cream,Tutorial,5,70568,5457,352,855,6664,9.44
+v_0517,Skincare,Under-Eye Patches,GRWM,3,108637,8449,428,1603,10480,9.65
+v_0518,Body Care,Whipped Scrub,Tutorial,1,28081,1268,70,161,1499,5.34
+v_0519,Skincare,Hydrating Serum,Dupes,5,75874,5053,224,796,6073,8.0
+v_0520,Haircare,Heat Protectant,Tutorial,3,9137,362,34,57,453,4.96
+v_0521,Haircare,Rosemary Oil,Tutorial,6,457201,16794,671,1685,19150,4.19
+v_0522,Makeup,Lip Oil,Routine,5,30149,1098,41,120,1259,4.18
+v_0523,Skincare,Hydrating Serum,Tutorial,4,1025633,44841,2114,6100,53055,5.17
+v_0524,Makeup,Tinted Moisturizer,GRWM,6,70107,3960,318,630,4908,7.0
+v_0525,Skincare,Hydrating Serum,Routine,5,278304,7531,527,997,9055,3.25
+v_0526,Makeup,Tinted Moisturizer,Routine,3,68235,3924,290,392,4606,6.75
+v_0527,Haircare,Rosemary Oil,GRWM,1,70265,5010,302,1004,6316,8.99
+v_0528,Haircare,Heat Protectant,GRWM,1,34227,3320,136,291,3747,10.95
+v_0529,Body Care,Body Butter,GRWM,3,85379,5209,445,952,6606,7.74
+v_0530,Skincare,Under-Eye Patches,GRWM,4,110569,8017,398,1417,9832,8.89
+v_0531,Body Care,Body Oil,Routine,1,26383,1576,60,270,1906,7.22
+v_0532,Body Care,Body Oil,GRWM,1,62158,4082,291,693,5066,8.15
+v_0533,Makeup,Tubing Mascara,GRWM,5,33086,2595,113,267,2975,8.99
+v_0534,Makeup,Lip Oil,Tutorial,5,1453614,102197,4071,14424,120692,8.3
+v_0535,Skincare,Barrier Cream,GRWM,1,65079,4894,417,808,6119,9.4
+v_0536,Skincare,Barrier Cream,GRWM,4,545142,37383,2377,5860,45620,8.37
+v_0537,Makeup,Tinted Moisturizer,GRWM,1,56709,3627,186,385,4198,7.4
+v_0538,Skincare,Exfoliating Toner,GRWM,5,102444,5160,280,461,5901,5.76
+v_0539,Skincare,Under-Eye Patches,Review,6,13124,519,43,60,622,4.74
+v_0540,Haircare,Rosemary Oil,Tutorial,6,40897,1765,72,232,2069,5.06
+v_0541,Haircare,Hair Mask,Dupes,4,96153,5145,215,706,6066,6.31
+v_0542,Makeup,Tubing Mascara,Review,4,574816,34546,2580,6096,43222,7.52
+v_0543,Haircare,Heat Protectant,GRWM,6,97595,8680,642,1455,10777,11.04
+v_0544,Haircare,Rosemary Oil,Dupes,4,441899,25976,0,3769,29745,6.73
+v_0545,Skincare,Barrier Cream,GRWM,3,168207,12743,743,1317,14803,8.8
+v_0546,Makeup,Tinted Moisturizer,Dupes,5,606598,33121,1297,4209,38627,6.37
+v_0547,Makeup,Tubing Mascara,Review,4,67727,3368,227,373,3968,5.86
+v_0548,Skincare,Under-Eye Patches,Tutorial,6,1635223,72227,5183,6989,84399,5.16
+v_0549,Body Care,Whipped Scrub,Routine,4,38909,2596,111,183,2890,7.43
+v_0550,Makeup,Lip Oil,Dupes,6,27000,1613,111,181,1905,7.06
+v_0551,Makeup,Cream Blush,Review,1,15168,1046,52,111,1209,7.97
+v_0552,Skincare,Exfoliating Toner,Review,1,1514100,71168,6572,10661,88401,5.84
+v_0553,Skincare,Hydrating Serum,Tutorial,1,212199,9286,792,731,10809,5.09
+v_0554,Haircare,Hair Mask,Dupes,4,47365,2449,146,247,2842,6.0
+v_0555,Skincare,Barrier Cream,Review,5,370915,21441,2036,1676,25153,6.78
+v_0556,Skincare,Hydrating Serum,Review,2,178796,11806,1171,1840,14817,8.29
+v_0557,Skincare,Barrier Cream,Dupes,1,942193,68940,3108,9957,82005,8.7
+v_0558,Makeup,Tubing Mascara,Routine,6,9777,892,0,101,993,10.16
+v_0559,Makeup,Lip Oil,GRWM,5,51794,5081,353,440,5874,11.34
+v_0560,Makeup,Cream Blush,Review,4,40084,1880,81,368,2329,5.81
+v_0561,Skincare,Under-Eye Patches,GRWM,3,5621,372,22,52,446,7.93
+v_0562,Skincare,Exfoliating Toner,GRWM,3,290229,23433,1180,3504,28117,9.69
+v_0563,Haircare,Heat Protectant,Review,1,51456,2168,193,281,2642,5.13
+v_0564,Makeup,Tinted Moisturizer,Dupes,2,191285,16404,1048,2914,20366,10.65
+v_0565,Makeup,Tinted Moisturizer,Dupes,6,1571755,126503,9877,21692,158072,10.06
+v_0566,Body Care,Whipped Scrub,Routine,3,46202,2722,160,318,3200,6.93
+v_0567,Body Care,Body Oil,Review,5,42298,2853,122,430,3405,8.05
+v_0568,Skincare,Under-Eye Patches,GRWM,5,85328,8005,746,846,9597,11.25
+v_0569,Makeup,Tinted Moisturizer,Dupes,2,263925,19383,701,2921,23005,8.72
+v_0570,Makeup,Tubing Mascara,Routine,2,35006,1850,72,219,2141,6.12
+v_0571,Skincare,Barrier Cream,Dupes,5,32201,3007,179,225,3411,10.59
+v_0572,Haircare,Heat Protectant,Tutorial,1,289047,20070,1569,3793,25432,8.8
+v_0573,Makeup,Cream Blush,Dupes,3,119639,7854,443,1381,9678,8.09
+v_0574,Body Care,Whipped Scrub,Routine,6,5125,279,11,30,320,6.24
+v_0575,Haircare,Heat Protectant,Tutorial,5,14868,803,47,164,1014,6.82
+v_0576,Makeup,Tinted Moisturizer,Dupes,5,514838,39127,2006,4355,45488,8.84
+v_0577,Haircare,Hair Mask,Dupes,1,123316,5719,216,756,6691,5.43
+v_0578,Makeup,Tinted Moisturizer,Tutorial,2,27150,808,53,135,996,3.67
+v_0579,Haircare,Heat Protectant,Tutorial,2,58599,2430,99,250,2779,4.74
+v_0580,Skincare,Under-Eye Patches,GRWM,2,74400,3959,217,514,4690,6.3
+v_0581,Makeup,Tinted Moisturizer,Tutorial,2,190318,7911,616,1255,9782,5.14
+v_0582,Makeup,Tinted Moisturizer,Dupes,6,12510,980,81,89,1150,9.19
+v_0583,Skincare,Exfoliating Toner,Routine,1,24508,1250,65,154,1469,5.99
+v_0584,Makeup,Cream Blush,Routine,5,104281,6235,334,654,7223,6.93
+v_0585,Haircare,Rosemary Oil,Dupes,4,64229,3226,165,496,3887,6.05
+v_0586,Makeup,Cream Blush,Routine,4,153801,6738,668,631,8037,5.23
+v_0587,Skincare,Exfoliating Toner,Review,2,14789,890,45,95,1030,6.96
+v_0588,Skincare,Exfoliating Toner,Dupes,2,116339,9049,441,1478,10968,9.43
+v_0589,Skincare,Barrier Cream,Dupes,4,302265,18420,1114,1612,21146,7.0
+v_0590,Skincare,Exfoliating Toner,Tutorial,2,137704,7913,371,960,9244,6.71
+v_0591,Haircare,Hair Mask,GRWM,5,87627,9452,428,1484,11364,12.97
+v_0592,Makeup,Tinted Moisturizer,Routine,1,64560,3389,145,570,4104,6.36
+v_0593,Skincare,Under-Eye Patches,Tutorial,1,24703,1103,78,88,1269,5.14
+v_0594,Makeup,Lip Oil,Review,5,66596,3332,248,595,4175,6.27
+v_0595,Skincare,Exfoliating Toner,Routine,4,376103,21708,1571,3328,26607,7.07
+v_0596,Skincare,Hydrating Serum,Routine,1,62646,3376,267,365,4008,6.4
+v_0597,Body Care,Whipped Scrub,Routine,6,23000,1226,69,202,1497,6.51
+v_0598,Makeup,Cream Blush,Review,1,38564,1211,106,185,1502,3.89
+v_0599,Haircare,Heat Protectant,Routine,6,94950,3508,290,522,4320,4.55
+v_0600,Makeup,Tinted Moisturizer,Dupes,5,45001,3122,259,428,3809,8.46
+v_0601,Makeup,Tubing Mascara,Review,6,137433,6688,560,1132,8380,6.1
+v_0602,Body Care,Body Butter,Dupes,6,144307,8797,510,1700,11007,7.63
+v_0603,Haircare,Heat Protectant,GRWM,2,232275,15170,835,2230,18235,7.85
+v_0604,Body Care,Whipped Scrub,Dupes,5,465388,31550,2051,5653,39254,8.43
+v_0605,Haircare,Heat Protectant,Tutorial,2,266897,17243,770,2970,20983,7.86
+v_0606,Body Care,Body Oil,GRWM,3,21709,1464,95,262,1821,8.39
+v_0607,Haircare,Rosemary Oil,Routine,2,22593,1383,53,256,1692,7.49
+v_0608,Skincare,Exfoliating Toner,Dupes,3,66270,4058,148,390,4596,6.94
+v_0609,Body Care,Whipped Scrub,Dupes,6,40679,3178,300,300,3778,9.29
+v_0610,Makeup,Tubing Mascara,Dupes,3,16650,1354,99,183,1636,9.83
+v_0611,Makeup,Tubing Mascara,Review,1,41184,2963,197,356,3516,8.54
+v_0612,Body Care,Body Oil,Dupes,2,39464,3105,184,459,3748,9.5
+v_0613,Haircare,Hair Mask,Dupes,5,30534,2427,173,413,3013,9.87
+v_0614,Haircare,Rosemary Oil,GRWM,4,48507,3403,300,617,4320,8.91
+v_0615,Skincare,Hydrating Serum,Dupes,4,338401,25960,1905,3095,30960,9.15
+v_0616,Body Care,Body Oil,Review,3,94751,6675,0,1077,7752,8.18
+v_0617,Body Care,Body Oil,GRWM,2,1818190,111815,6936,10425,129176,7.1
+v_0618,Skincare,Hydrating Serum,Review,4,91278,3792,226,543,4561,5.0
+v_0619,Skincare,Under-Eye Patches,Review,4,50157,2799,223,214,3236,6.45
+v_0620,Skincare,Barrier Cream,GRWM,6,73524,5842,542,757,7141,9.71
+v_0621,Body Care,Body Oil,Tutorial,4,102073,4173,254,567,4994,4.89
+v_0622,Makeup,Tinted Moisturizer,Routine,6,128776,7063,406,1092,8561,6.65
+v_0623,Haircare,Hair Mask,Routine,5,1087862,53881,0,8580,62461,5.74
+v_0624,Makeup,Tubing Mascara,Review,1,24369,402,26,48,476,1.95
+v_0625,Haircare,Heat Protectant,Tutorial,3,223409,10627,1077,820,12524,5.61
+v_0626,Makeup,Cream Blush,Dupes,3,95806,6267,512,561,7340,7.66
+v_0627,Body Care,Body Oil,Dupes,1,9486,606,37,122,765,8.06
+v_0628,Skincare,Hydrating Serum,Routine,2,199169,15434,0,2829,18263,9.17
+v_0629,Makeup,Cream Blush,Tutorial,5,379994,12875,797,1430,15102,3.97
+v_0630,Haircare,Hair Mask,Tutorial,3,23997,985,37,100,1122,4.68
+v_0631,Haircare,Heat Protectant,Review,1,72286,755,52,96,903,1.25
+v_0632,Haircare,Heat Protectant,Review,2,7762,335,30,55,420,5.41
+v_0633,Skincare,Barrier Cream,GRWM,2,14236,930,69,105,1104,7.75
+v_0634,Makeup,Cream Blush,Dupes,2,285626,16781,853,1426,19060,6.67
+v_0635,Skincare,Hydrating Serum,Tutorial,1,39881,3012,231,349,3592,9.01
+v_0636,Skincare,Hydrating Serum,Review,5,17302,1113,94,122,1329,7.68
+v_0637,Body Care,Whipped Scrub,Review,5,98548,5464,283,607,6354,6.45
+v_0638,Body Care,Body Oil,Review,3,37081,1857,131,163,2151,5.8
+v_0639,Body Care,Body Butter,GRWM,4,39653,3503,253,527,4283,10.8
+v_0640,Haircare,Heat Protectant,Dupes,6,191209,13602,1165,1823,16590,8.68
+v_0641,Body Care,Body Butter,Dupes,6,16151,940,41,97,1078,6.67
+v_0642,Haircare,Rosemary Oil,Tutorial,1,22540,548,27,80,655,2.91
+v_0643,Skincare,Hydrating Serum,Tutorial,6,89349,4254,273,548,5075,5.68
+v_0644,Skincare,Exfoliating Toner,Review,1,257876,17928,665,2883,21476,8.33
+v_0645,Makeup,Tinted Moisturizer,Tutorial,1,365715,35468,2053,6290,43811,11.98
+v_0646,Haircare,Hair Mask,Review,3,30805,1682,142,149,1973,6.4
+v_0647,Skincare,Under-Eye Patches,Dupes,5,247358,14040,645,2558,17243,6.97
+v_0648,Makeup,Tubing Mascara,Dupes,1,26387,1384,86,211,1681,6.37
+v_0649,Body Care,Body Oil,Tutorial,2,785497,49831,4748,7720,62299,7.93
+v_0650,Skincare,Exfoliating Toner,Dupes,2,16749,671,46,81,798,4.76
+v_0651,Makeup,Tubing Mascara,GRWM,3,411277,31478,2168,3727,37373,9.09
+v_0652,Haircare,Heat Protectant,GRWM,6,31150,2516,183,191,2890,9.28
+v_0653,Body Care,Body Oil,Review,2,1001711,60995,2902,11685,75582,7.55
+v_0654,Skincare,Exfoliating Toner,Review,2,157742,7620,357,1153,9130,5.79
+v_0655,Haircare,Heat Protectant,Dupes,1,19520,1470,120,188,1778,9.11
+v_0656,Skincare,Under-Eye Patches,Review,2,37090,1993,126,290,2409,6.5
+v_0657,Haircare,Hair Mask,Review,1,201902,8714,444,639,9797,4.85
+v_0658,Skincare,Exfoliating Toner,Tutorial,4,287345,23077,0,2268,25345,8.82
+v_0659,Makeup,Cream Blush,Routine,3,66707,3044,280,473,3797,5.69
+v_0660,Makeup,Lip Oil,Review,3,77502,5149,0,695,5844,7.54
+v_0661,Skincare,Exfoliating Toner,Review,5,195998,2622,220,452,3294,1.68
+v_0662,Haircare,Heat Protectant,Review,4,86798,6886,386,989,8261,9.52
+v_0663,Skincare,Hydrating Serum,Tutorial,1,13608,1119,77,154,1350,9.92
+v_0664,Skincare,Exfoliating Toner,Tutorial,3,25416,1368,71,236,1675,6.59
+v_0665,Skincare,Hydrating Serum,Review,2,99276,6238,286,505,7029,7.08
+v_0666,Body Care,Whipped Scrub,Review,5,355090,22111,1533,3492,27136,7.64
+v_0667,Haircare,Hair Mask,Review,2,597660,24426,2019,4100,30545,5.11
+v_0668,Haircare,Heat Protectant,GRWM,1,201468,15643,769,1692,18104,8.99
+v_0669,Skincare,Hydrating Serum,Review,5,106242,4110,269,413,4792,4.51
+v_0670,Makeup,Tubing Mascara,Routine,3,193582,8081,534,832,9447,4.88
+v_0671,Skincare,Barrier Cream,GRWM,1,30737,2764,135,264,3163,10.29
+v_0672,Makeup,Tubing Mascara,GRWM,5,59922,4946,365,704,6015,10.04
+v_0673,Haircare,Heat Protectant,Review,2,25050,1007,48,94,1149,4.59
+v_0674,Body Care,Body Butter,GRWM,6,14424,840,56,128,1024,7.1
+v_0675,Makeup,Tubing Mascara,Dupes,5,112827,6704,0,573,7277,6.45
+v_0676,Makeup,Cream Blush,Review,3,93076,5885,402,465,6752,7.25
+v_0677,Haircare,Heat Protectant,Routine,4,178787,6279,367,740,7386,4.13
+v_0678,Makeup,Tubing Mascara,Dupes,4,148739,10954,721,1085,12760,8.58
+v_0679,Skincare,Under-Eye Patches,Review,4,100252,6440,414,1273,8127,8.11
+v_0680,Makeup,Tinted Moisturizer,Dupes,1,150784,10794,946,1133,12873,8.54
+v_0681,Skincare,Hydrating Serum,Dupes,2,69183,6343,397,598,7338,10.61
+v_0682,Skincare,Hydrating Serum,GRWM,2,125086,8100,700,786,9586,7.66
+v_0683,Skincare,Exfoliating Toner,Routine,5,28453,1418,71,168,1657,5.82
+v_0684,Makeup,Tubing Mascara,Review,1,118257,4576,256,648,5480,4.63
+v_0685,Makeup,Cream Blush,Tutorial,4,174371,12540,502,2057,15099,8.66
+v_0686,Skincare,Exfoliating Toner,GRWM,5,30620,1703,109,206,2018,6.59
+v_0687,Makeup,Lip Oil,GRWM,6,78228,5691,457,882,7030,8.99
+v_0688,Haircare,Rosemary Oil,Tutorial,2,32510,1703,149,224,2076,6.39
+v_0689,Body Care,Whipped Scrub,Tutorial,1,36884,1356,94,234,1684,4.57
+v_0690,Makeup,Tubing Mascara,GRWM,5,16943,979,76,144,1199,7.08
+v_0691,Skincare,Under-Eye Patches,Review,1,379082,28427,1365,3126,32918,8.68
+v_0692,Haircare,Rosemary Oil,Dupes,1,292258,21092,829,3392,25313,8.66
+v_0693,Skincare,Barrier Cream,GRWM,6,147070,7685,663,1354,9702,6.6
+v_0694,Skincare,Exfoliating Toner,Routine,6,949656,55782,2590,7195,65567,6.9
+v_0695,Haircare,Heat Protectant,Routine,5,57181,3001,123,563,3687,6.45
+v_0696,Makeup,Tinted Moisturizer,Dupes,6,3765123,482056,44600,85807,612463,16.27
+v_0697,Body Care,Body Butter,Routine,1,54405,3078,301,307,3686,6.78
+v_0698,Makeup,Tinted Moisturizer,Review,1,101900,4621,356,811,5788,5.68
+v_0699,Body Care,Body Butter,Routine,2,43603,3511,199,489,4199,9.63
+v_0700,Skincare,Hydrating Serum,Dupes,1,118661,4733,410,649,5792,4.88
+v_0701,Skincare,Barrier Cream,GRWM,6,216707,14804,758,2097,17659,8.15
+v_0702,Skincare,Barrier Cream,Routine,1,63064,5330,340,961,6631,10.51
+v_0703,Skincare,Hydrating Serum,Routine,4,736553,39720,2209,5590,47519,6.45
+v_0704,Haircare,Heat Protectant,Tutorial,6,99797,2589,229,344,3162,3.17
+v_0705,Skincare,Hydrating Serum,Tutorial,5,103946,5148,451,385,5984,5.76
+v_0706,Makeup,Tinted Moisturizer,Review,2,22433,1773,132,221,2126,9.48
+v_0707,Body Care,Body Oil,GRWM,3,126001,9586,414,1758,11758,9.33
+v_0708,Body Care,Body Butter,Dupes,4,61437,3448,227,550,4225,6.88
+v_0709,Makeup,Cream Blush,Review,5,33166,1360,72,111,1543,4.65
+v_0710,Makeup,Tubing Mascara,Tutorial,3,26651,1212,106,213,1531,5.74
+v_0711,Haircare,Hair Mask,Routine,2,2357925,142797,6287,24296,173380,7.35
+v_0712,Body Care,Body Butter,Tutorial,5,51921,3790,156,546,4492,8.65
+v_0713,Haircare,Heat Protectant,Tutorial,6,11003,822,62,59,943,8.57
+v_0714,Haircare,Rosemary Oil,Routine,3,29505,1786,115,254,2155,7.3
+v_0715,Body Care,Whipped Scrub,Dupes,1,68389,3133,287,261,3681,5.38
+v_0716,Skincare,Exfoliating Toner,Routine,4,148846,4651,193,527,5371,3.61
+v_0717,Makeup,Tinted Moisturizer,Routine,6,150427,9868,797,1399,12064,8.02
+v_0718,Skincare,Under-Eye Patches,Routine,6,176239,5852,214,1016,7082,4.02
+v_0719,Body Care,Whipped Scrub,Dupes,3,31624,2110,80,244,2434,7.7
+v_0720,Haircare,Hair Mask,Routine,1,113843,7086,429,1181,8696,7.64
+v_0721,Makeup,Cream Blush,Dupes,4,23415,1264,60,221,1545,6.6
+v_0722,Makeup,Cream Blush,Review,5,32678,1255,87,90,1432,4.38
+v_0723,Skincare,Hydrating Serum,Dupes,6,22181,1597,58,155,1810,8.16
+v_0724,Haircare,Rosemary Oil,Tutorial,1,15601,958,37,153,1148,7.36
+v_0725,Skincare,Barrier Cream,GRWM,2,291697,26514,2056,4204,32774,11.24
+v_0726,Skincare,Under-Eye Patches,Tutorial,3,179010,11568,559,1370,13497,7.54
+v_0727,Skincare,Hydrating Serum,GRWM,1,260319,19178,1414,2829,23421,9.0
+v_0728,Skincare,Hydrating Serum,Review,6,76965,3075,260,467,3802,4.94
+v_0729,Makeup,Cream Blush,Routine,1,200757,7464,288,1172,8924,4.45
+v_0730,Makeup,Tinted Moisturizer,Dupes,4,7408,485,38,73,596,8.05
+v_0731,Skincare,Barrier Cream,Dupes,6,224586,16960,909,1436,19305,8.6
+v_0732,Skincare,Under-Eye Patches,Tutorial,5,92066,5802,327,501,6630,7.2
+v_0733,Skincare,Barrier Cream,Review,5,165255,3109,131,279,3519,2.13
+v_0734,Makeup,Lip Oil,Tutorial,2,119854,4726,425,905,6056,5.05
+v_0735,Skincare,Exfoliating Toner,Routine,5,20269,1429,105,273,1807,8.92
+v_0736,Body Care,Body Butter,Routine,3,10431,596,38,97,731,7.01
+v_0737,Skincare,Under-Eye Patches,Routine,1,28979,888,83,76,1047,3.61
+v_0738,Skincare,Hydrating Serum,Review,3,152420,13854,798,2007,16659,10.93
+v_0739,Makeup,Tinted Moisturizer,Dupes,3,179354,12731,1129,1192,15052,8.39
+v_0740,Makeup,Tinted Moisturizer,Tutorial,4,12353,730,59,87,876,7.09
+v_0741,Skincare,Hydrating Serum,Routine,2,20426,1230,114,129,1473,7.21
+v_0742,Skincare,Hydrating Serum,Routine,3,28561,1426,124,235,1785,6.25
+v_0743,Haircare,Rosemary Oil,Tutorial,3,45959,1963,184,173,2320,5.05
+v_0744,Skincare,Barrier Cream,Review,2,12448,1145,49,167,1361,10.93
+v_0745,Makeup,Lip Oil,Routine,5,11514,821,68,155,1044,9.07
+v_0746,Makeup,Tinted Moisturizer,Tutorial,2,25125,1799,144,263,2206,8.78
+v_0747,Skincare,Hydrating Serum,Review,5,81808,5034,390,425,5849,7.15
+v_0748,Makeup,Tubing Mascara,Tutorial,2,15760,571,31,107,709,4.5
+v_0749,Body Care,Whipped Scrub,Tutorial,6,62910,4496,446,708,5650,8.98
+v_0750,Haircare,Heat Protectant,Tutorial,3,289560,11644,561,1472,13677,4.72
+v_0751,Skincare,Hydrating Serum,Review,1,13463,800,52,120,972,7.22
+v_0752,Skincare,Hydrating Serum,Dupes,1,55917,2489,164,432,3085,5.52
+v_0753,Skincare,Under-Eye Patches,Tutorial,5,277114,5452,255,722,6429,2.32
+v_0754,Makeup,Cream Blush,Routine,6,42457,2367,200,343,2910,6.85
+v_0755,Body Care,Body Oil,GRWM,2,34691,2013,82,251,2346,6.76
+v_0756,Skincare,Barrier Cream,Routine,4,331885,7364,541,563,8468,2.55
+v_0757,Skincare,Barrier Cream,Dupes,4,49116,3809,341,653,4803,9.78
+v_0758,Haircare,Rosemary Oil,Review,1,307381,26358,1567,2398,30323,9.86
+v_0759,Skincare,Exfoliating Toner,GRWM,3,127728,11643,943,1433,14019,10.98
+v_0760,Makeup,Tinted Moisturizer,Review,5,46831,2306,106,277,2689,5.74
+v_0761,Body Care,Body Butter,GRWM,6,136434,9356,840,1023,11219,8.22
+v_0762,Skincare,Exfoliating Toner,Review,6,110922,7478,712,920,9110,8.21
+v_0763,Skincare,Exfoliating Toner,Review,1,275722,20344,907,2937,24188,8.77
+v_0764,Skincare,Hydrating Serum,Dupes,2,35852,2281,181,255,2717,7.58
+v_0765,Haircare,Hair Mask,Review,3,77155,4154,280,391,4825,6.25
+v_0766,Skincare,Under-Eye Patches,Review,1,67510,3759,271,704,4734,7.01
+v_0767,Skincare,Exfoliating Toner,Dupes,4,182662,15300,1146,2757,19203,10.51
+v_0768,Skincare,Barrier Cream,Dupes,1,19289,1303,86,168,1557,8.07
+v_0769,Skincare,Exfoliating Toner,Tutorial,1,274325,13958,1031,1592,16581,6.04
+v_0770,Makeup,Tubing Mascara,Routine,1,134085,9792,516,804,11112,8.29
+v_0771,Skincare,Under-Eye Patches,Review,2,13200,993,58,75,1126,8.53
+v_0772,Makeup,Lip Oil,Routine,5,351773,22720,1921,2604,27245,7.75
+v_0773,Makeup,Lip Oil,Review,2,1334839,104020,4709,20300,129029,9.67
+v_0774,Haircare,Heat Protectant,GRWM,6,268978,16514,1245,2766,20525,7.63
+v_0775,Skincare,Under-Eye Patches,Review,2,467465,36203,1787,4325,42315,9.05
+v_0776,Haircare,Hair Mask,GRWM,1,81714,6581,566,1228,8375,10.25
+v_0777,Makeup,Cream Blush,Review,3,8434,959,65,113,1137,13.48
+v_0778,Skincare,Barrier Cream,Tutorial,5,6652,225,14,24,263,3.95
+v_0779,Body Care,Whipped Scrub,Tutorial,1,101886,4249,222,536,5007,4.91
+v_0780,Haircare,Hair Mask,Review,1,33875,2129,129,202,2460,7.26
+v_0781,Skincare,Exfoliating Toner,GRWM,6,22271,1768,161,308,2237,10.04
+v_0782,Haircare,Heat Protectant,Routine,4,67402,5641,389,674,6704,9.95
+v_0783,Makeup,Tubing Mascara,GRWM,3,162797,9284,624,1467,11375,6.99
+v_0784,Makeup,Tubing Mascara,Dupes,5,11064,931,77,113,1121,10.13
+v_0785,Haircare,Heat Protectant,Tutorial,6,40801,3088,176,541,3805,9.33
+v_0786,Makeup,Lip Oil,Review,3,520649,34982,2115,5116,42213,8.11
+v_0787,Haircare,Hair Mask,GRWM,4,18072,1006,56,129,1191,6.59
+v_0788,Skincare,Hydrating Serum,GRWM,1,226543,22121,962,1877,24960,11.02
+v_0789,Body Care,Body Butter,Tutorial,2,38943,2818,229,524,3571,9.17
+v_0790,Makeup,Tubing Mascara,Routine,4,148677,9317,843,1313,11473,7.72
+v_0791,Skincare,Barrier Cream,GRWM,2,304530,21276,2042,2401,25719,8.45
+v_0792,Makeup,Lip Oil,GRWM,6,191696,14876,1271,2536,18683,9.75
+v_0793,Skincare,Under-Eye Patches,Routine,6,238448,12677,795,990,14462,6.07
+v_0794,Skincare,Under-Eye Patches,Dupes,2,16365,1296,71,146,1513,9.25
+v_0795,Skincare,Hydrating Serum,Tutorial,3,311065,16064,1263,2321,19648,6.32
+v_0796,Skincare,Barrier Cream,Routine,2,24137,988,90,109,1187,4.92
+v_0797,Skincare,Barrier Cream,Dupes,4,102478,5609,435,706,6750,6.59
+v_0798,Skincare,Under-Eye Patches,GRWM,1,102306,6059,392,619,7070,6.91
+v_0799,Body Care,Body Oil,GRWM,3,137401,9836,792,897,11525,8.39
+v_0800,Body Care,Whipped Scrub,GRWM,4,113328,8340,657,610,9607,8.48
+v_0801,Body Care,Body Oil,Tutorial,4,24417,1447,129,128,1704,6.98
+v_0802,Skincare,Exfoliating Toner,Review,4,12647,802,65,147,1014,8.02
+v_0803,Haircare,Heat Protectant,Tutorial,2,227306,10076,616,1401,12093,5.32
+v_0804,Makeup,Lip Oil,GRWM,5,93114,9265,465,1159,10889,11.69
+v_0805,Skincare,Hydrating Serum,GRWM,5,325849,22652,1427,2555,26634,8.17
+v_0806,Skincare,Barrier Cream,Tutorial,5,68999,3263,180,509,3952,5.73
+v_0807,Body Care,Body Butter,GRWM,3,11770,915,86,83,1084,9.21
+v_0808,Skincare,Exfoliating Toner,GRWM,6,256778,10119,687,1086,11892,4.63
+v_0809,Makeup,Tubing Mascara,Review,3,45185,1916,119,279,2314,5.12
+v_0810,Haircare,Hair Mask,Dupes,5,114074,10078,566,1288,11932,10.46
+v_0811,Skincare,Under-Eye Patches,Routine,2,31518,751,59,131,941,2.99
+v_0812,Skincare,Exfoliating Toner,Review,2,620073,43018,3033,8109,54160,8.73
+v_0813,Haircare,Hair Mask,Dupes,4,23399,2346,98,384,2828,12.09
+v_0814,Makeup,Tubing Mascara,Review,4,47162,2360,200,213,2773,5.88
+v_0815,Skincare,Hydrating Serum,Routine,5,84093,5213,286,412,5911,7.03
+v_0816,Haircare,Hair Mask,GRWM,2,17680,1562,98,146,1806,10.21
+v_0817,Haircare,Heat Protectant,Review,6,112384,5370,252,866,6488,5.77
+v_0818,Makeup,Tubing Mascara,Tutorial,2,594505,42244,2824,7412,52480,8.83
+v_0819,Makeup,Lip Oil,Dupes,4,38654,2245,180,422,2847,7.37
+v_0820,Skincare,Under-Eye Patches,Tutorial,6,122233,5385,502,609,6496,5.31
+v_0821,Skincare,Under-Eye Patches,GRWM,4,2500,152,6,25,183,7.32
+v_0822,Makeup,Tubing Mascara,GRWM,5,69522,5000,502,726,6228,8.96
+v_0823,Skincare,Hydrating Serum,Review,6,48681,3604,280,611,4495,9.23
+v_0824,Body Care,Body Oil,GRWM,6,25234,1734,91,236,2061,8.17
+v_0825,Haircare,Rosemary Oil,Review,3,298309,10013,475,881,11369,3.81
+v_0826,Skincare,Barrier Cream,Tutorial,3,47853,1671,93,141,1905,3.98
+v_0827,Makeup,Tinted Moisturizer,Routine,2,58063,3607,312,659,4578,7.88
+v_0828,Skincare,Barrier Cream,Review,4,44786,3658,203,468,4329,9.67
+v_0829,Haircare,Rosemary Oil,Dupes,6,6052,485,30,53,568,9.39
+v_0830,Skincare,Hydrating Serum,GRWM,3,16788,1040,85,124,1249,7.44
+v_0831,Makeup,Tubing Mascara,Tutorial,3,255103,17410,1508,2006,20924,8.2
+v_0832,Makeup,Tubing Mascara,Routine,1,4708,243,18,44,305,6.48
+v_0833,Makeup,Tinted Moisturizer,Tutorial,3,27005,1239,105,103,1447,5.36
+v_0834,Body Care,Whipped Scrub,Dupes,2,43493,2301,111,206,2618,6.02
+v_0835,Body Care,Whipped Scrub,GRWM,6,705533,68499,5898,11096,85493,12.12
+v_0836,Makeup,Cream Blush,Dupes,4,198627,5359,298,781,6438,3.24
+v_0837,Body Care,Body Oil,GRWM,1,35443,2859,130,261,3250,9.17
+v_0838,Haircare,Heat Protectant,Review,1,398661,18340,1751,1409,21500,5.39
+v_0839,Makeup,Lip Oil,Tutorial,6,27926,1385,64,131,1580,5.66
+v_0840,Makeup,Tubing Mascara,Tutorial,6,271530,22443,989,2310,25742,9.48
+v_0841,Skincare,Exfoliating Toner,Tutorial,5,12500,519,39,39,597,4.78
+v_0842,Body Care,Body Oil,Review,1,295149,13317,697,1238,15252,5.17
+v_0843,Makeup,Tubing Mascara,Review,1,43132,2224,99,360,2683,6.22
+v_0844,Makeup,Tinted Moisturizer,Routine,2,19205,1159,85,205,1449,7.54
+v_0845,Skincare,Exfoliating Toner,Tutorial,5,55145,2543,210,464,3217,5.83
+v_0846,Haircare,Rosemary Oil,Review,5,104877,2852,245,348,3445,3.28
+v_0847,Makeup,Tubing Mascara,Dupes,6,38439,2114,98,239,2451,6.38
+v_0848,Body Care,Whipped Scrub,Routine,1,150263,11559,788,2179,14526,9.67
+v_0849,Skincare,Exfoliating Toner,Dupes,1,34273,2324,210,406,2940,8.58
+v_0850,Haircare,Rosemary Oil,Routine,6,163814,10285,461,1379,12125,7.4
+v_0851,Skincare,Hydrating Serum,Dupes,6,129948,8294,0,886,9180,7.06
+v_0852,Skincare,Exfoliating Toner,GRWM,5,67562,3971,146,447,4564,6.76
+v_0853,Haircare,Hair Mask,GRWM,1,41200,3881,275,545,4701,11.41
+v_0854,Haircare,Hair Mask,Routine,1,89054,4555,217,623,5395,6.06
+v_0855,Skincare,Under-Eye Patches,Review,1,149542,7160,556,515,8231,5.5
+v_0856,Makeup,Lip Oil,Dupes,5,1066976,93032,8911,17790,119733,11.22
+v_0857,Body Care,Whipped Scrub,Routine,6,248016,9984,507,1474,11965,4.82
+v_0858,Haircare,Heat Protectant,GRWM,4,260091,15262,1188,2261,18711,7.19
+v_0859,Makeup,Cream Blush,Routine,2,4053397,227778,10728,21447,259953,6.41
+v_0860,Makeup,Tinted Moisturizer,Review,5,143021,7501,287,1269,9057,6.33
+v_0861,Body Care,Body Butter,Review,1,137316,8265,655,1289,10209,7.43
+v_0862,Body Care,Body Oil,Dupes,5,182630,18835,1198,1610,21643,11.85
+v_0863,Body Care,Body Oil,Routine,6,19699,1129,109,169,1407,7.14
+v_0864,Makeup,Cream Blush,Dupes,5,41066,1311,87,193,1591,3.87
+v_0865,Skincare,Hydrating Serum,Dupes,6,37872,2866,131,498,3495,9.23
+v_0866,Haircare,Hair Mask,Dupes,4,169719,11398,764,1173,13335,7.86
+v_0867,Haircare,Hair Mask,Review,3,58313,3365,0,568,3933,6.74
+v_0868,Body Care,Body Butter,Tutorial,2,87526,4864,452,650,5966,6.82
+v_0869,Skincare,Barrier Cream,Routine,6,300647,15793,1250,1349,18392,6.12
+v_0870,Skincare,Hydrating Serum,Dupes,5,224604,15432,887,1330,17649,7.86
+v_0871,Body Care,Body Butter,GRWM,2,59264,4778,325,460,5563,9.39
+v_0872,Skincare,Barrier Cream,GRWM,6,30608,1949,144,200,2293,7.49
+v_0873,Haircare,Heat Protectant,Tutorial,1,319930,11500,1019,1615,14134,4.42
+v_0874,Makeup,Lip Oil,Review,4,199997,21914,853,3385,26152,13.08
+v_0875,Body Care,Whipped Scrub,Dupes,2,9062,541,20,50,611,6.74
+v_0876,Haircare,Rosemary Oil,Dupes,4,48674,3706,151,674,4531,9.31
+v_0877,Makeup,Cream Blush,Dupes,3,90687,4305,249,380,4934,5.44
+v_0878,Skincare,Barrier Cream,Routine,3,201285,11828,723,1625,14176,7.04
+v_0879,Makeup,Tubing Mascara,GRWM,5,238740,13305,583,2421,16309,6.83
+v_0880,Makeup,Tubing Mascara,GRWM,5,105776,6571,407,1154,8132,7.69
+v_0881,Makeup,Lip Oil,Tutorial,3,156502,11082,700,1678,13460,8.6
+v_0882,Makeup,Lip Oil,Routine,6,79489,5005,0,778,5783,7.28
+v_0883,Haircare,Rosemary Oil,Review,3,30455,1913,176,171,2260,7.42
+v_0884,Makeup,Lip Oil,Review,1,52071,1314,92,94,1500,2.88
+v_0885,Skincare,Exfoliating Toner,GRWM,1,74958,7201,451,944,8596,11.47
+v_0886,Makeup,Lip Oil,Review,2,69907,2483,159,198,2840,4.06
+v_0887,Makeup,Tubing Mascara,GRWM,5,6303,583,33,70,686,10.88
+v_0888,Skincare,Hydrating Serum,GRWM,4,43620,4021,334,379,4734,10.85
+v_0889,Skincare,Hydrating Serum,GRWM,3,78674,6043,446,1152,7641,9.71
+v_0890,Body Care,Body Butter,Tutorial,3,50727,1927,133,360,2420,4.77
+v_0891,Skincare,Hydrating Serum,Review,6,53057,3109,273,512,3894,7.34
+v_0892,Haircare,Rosemary Oil,Tutorial,4,137914,6607,0,1007,7614,5.52
+v_0893,Skincare,Exfoliating Toner,Review,1,17986,1007,83,89,1179,6.56
+v_0894,Skincare,Barrier Cream,Routine,1,8809,463,22,34,519,5.89
+v_0895,Body Care,Body Butter,Dupes,3,46508,1660,77,258,1995,4.29
+v_0896,Haircare,Rosemary Oil,Tutorial,3,197471,14895,1114,2145,18154,9.19
+v_0897,Skincare,Under-Eye Patches,Review,6,655936,33890,2221,4030,40141,6.12
+v_0898,Skincare,Under-Eye Patches,GRWM,4,202150,12692,977,1633,15302,7.57
+v_0899,Skincare,Barrier Cream,Routine,5,10843,481,40,64,585,5.4
+v_0900,Makeup,Lip Oil,Tutorial,4,54064,3046,175,328,3549,6.56
+v_0901,Makeup,Cream Blush,Review,3,102091,4029,213,440,4682,4.59
+v_0902,Skincare,Barrier Cream,Tutorial,4,92122,1567,100,187,1854,2.01
+v_0903,Skincare,Barrier Cream,Review,4,147428,8599,471,1297,10367,7.03
+v_0904,Makeup,Cream Blush,GRWM,5,22200,1849,134,329,2312,10.41
+v_0905,Haircare,Rosemary Oil,Tutorial,2,79573,4044,327,553,4924,6.19
+v_0906,Body Care,Body Oil,Dupes,4,126301,6252,420,1043,7715,6.11
+v_0907,Makeup,Cream Blush,Dupes,2,213923,15679,1229,2612,19520,9.12
+v_0908,Skincare,Barrier Cream,Tutorial,5,25657,732,51,65,848,3.31
+v_0909,Skincare,Hydrating Serum,GRWM,5,46691,2367,198,377,2942,6.3
+v_0910,Skincare,Exfoliating Toner,Tutorial,4,2500,106,5,14,125,5.0
+v_0911,Body Care,Body Butter,Routine,6,32601,2112,0,313,2425,7.44
+v_0912,Haircare,Hair Mask,Tutorial,4,36985,1689,140,136,1965,5.31
+v_0913,Haircare,Rosemary Oil,GRWM,1,19429,1262,64,223,1549,7.97
+v_0914,Haircare,Hair Mask,Review,4,90698,7416,546,1466,9428,10.39
+v_0915,Haircare,Rosemary Oil,Dupes,5,68001,5389,0,378,5767,8.48
+v_0916,Haircare,Rosemary Oil,GRWM,1,3878,306,15,29,350,9.03
+v_0917,Skincare,Under-Eye Patches,GRWM,1,96777,5964,502,586,7052,7.29
+v_0918,Skincare,Barrier Cream,Tutorial,2,21877,966,90,160,1216,5.56
+v_0919,Skincare,Barrier Cream,GRWM,6,137502,4481,416,680,5577,4.06
+v_0920,Makeup,Tinted Moisturizer,Dupes,4,13816,1216,72,112,1400,10.13
+v_0921,Skincare,Exfoliating Toner,Tutorial,6,76040,4422,339,795,5556,7.31
+v_0922,Haircare,Heat Protectant,Dupes,6,50609,3603,328,393,4324,8.54
+v_0923,Makeup,Lip Oil,Review,4,108449,5406,394,716,6516,6.01
+v_0924,Makeup,Cream Blush,Review,5,86000,5816,245,677,6738,7.83
+v_0925,Skincare,Exfoliating Toner,Dupes,2,52485,2243,91,317,2651,5.05
+v_0926,Skincare,Hydrating Serum,Review,1,9925,423,37,57,517,5.21
+v_0927,Skincare,Under-Eye Patches,Review,3,10717,374,23,40,437,4.08
+v_0928,Haircare,Hair Mask,GRWM,4,34233,3452,175,422,4049,11.83
+v_0929,Makeup,Lip Oil,Dupes,2,72347,6526,351,1119,7996,11.05
+v_0930,Body Care,Whipped Scrub,Dupes,2,33166,1063,92,150,1305,3.93
+v_0931,Skincare,Hydrating Serum,Dupes,1,164847,7037,480,1368,8885,5.39
+v_0932,Makeup,Cream Blush,GRWM,5,50869,3414,308,482,4204,8.26
+v_0933,Makeup,Lip Oil,Dupes,6,20858,1287,105,216,1608,7.71
+v_0934,Body Care,Whipped Scrub,Dupes,5,50944,2589,235,266,3090,6.07
+v_0935,Body Care,Body Oil,GRWM,3,98088,10588,904,1690,13182,13.44
+v_0936,Skincare,Hydrating Serum,Tutorial,4,111564,6900,340,687,7927,7.11
+v_0937,Haircare,Heat Protectant,Review,6,840618,49743,3942,3880,57565,6.85
+v_0938,Skincare,Under-Eye Patches,Review,4,30651,1288,49,119,1456,4.75
+v_0939,Haircare,Heat Protectant,Dupes,2,66468,5649,526,411,6586,9.91
+v_0940,Skincare,Hydrating Serum,Review,3,127257,5925,314,1130,7369,5.79
+v_0941,Skincare,Under-Eye Patches,Review,5,70937,3562,266,673,4501,6.35
+v_0942,Haircare,Heat Protectant,Routine,3,38147,2368,213,401,2982,7.82
+v_0943,Skincare,Barrier Cream,Tutorial,6,9759,257,12,22,291,2.98
+v_0944,Makeup,Lip Oil,Tutorial,6,37643,3160,264,547,3971,10.55
+v_0945,Makeup,Tubing Mascara,GRWM,1,18109,1292,49,216,1557,8.6
+v_0946,Skincare,Hydrating Serum,Dupes,5,7750,751,45,80,876,11.3
+v_0947,Body Care,Whipped Scrub,GRWM,3,25994,1338,88,182,1608,6.19
+v_0948,Haircare,Rosemary Oil,Routine,4,18747,683,42,110,835,4.45
+v_0949,Haircare,Rosemary Oil,Tutorial,2,156205,5255,387,407,6049,3.87
+v_0950,Skincare,Under-Eye Patches,GRWM,3,159759,11462,1089,1584,14135,8.85
+v_0951,Makeup,Lip Oil,Routine,2,22583,1244,69,200,1513,6.7
+v_0952,Skincare,Under-Eye Patches,Routine,1,52141,2299,171,229,2699,5.18
+v_0953,Skincare,Barrier Cream,Dupes,5,6531,356,31,44,431,6.6
+v_0954,Skincare,Exfoliating Toner,Review,1,38459,1323,105,173,1601,4.16
+v_0955,Haircare,Hair Mask,Review,3,122845,6420,252,1051,7723,6.29
+v_0956,Haircare,Heat Protectant,Tutorial,2,213719,9484,918,1862,12264,5.74
+v_0957,Body Care,Body Butter,Review,1,28942,1217,48,215,1480,5.11
+v_0958,Makeup,Tinted Moisturizer,Dupes,3,287050,28575,1978,4065,34618,12.06
+v_0959,Makeup,Cream Blush,GRWM,6,10194,713,50,101,864,8.48
+v_0960,Makeup,Tinted Moisturizer,Routine,6,14445,1032,91,157,1280,8.86
+v_0961,Makeup,Tubing Mascara,Tutorial,3,183976,8334,374,1145,9853,5.36
+v_0962,Makeup,Tinted Moisturizer,Tutorial,4,642073,37106,1749,2959,41814,6.51
+v_0963,Skincare,Barrier Cream,Dupes,6,138893,9470,788,1513,11771,8.47
+v_0964,Skincare,Hydrating Serum,Routine,2,69394,1704,81,284,2069,2.98
+v_0965,Haircare,Heat Protectant,GRWM,6,4214,420,26,53,499,11.84
+v_0966,Makeup,Cream Blush,Tutorial,1,5275,262,22,48,332,6.29
+v_0967,Haircare,Hair Mask,Dupes,2,86529,6911,541,1100,8552,9.88
+v_0968,Skincare,Hydrating Serum,Routine,3,45914,1823,93,221,2137,4.65
+v_0969,Makeup,Cream Blush,Review,1,17369,897,48,66,1011,5.82
+v_0970,Skincare,Under-Eye Patches,Dupes,5,79634,4442,423,355,5220,6.55
+v_0971,Skincare,Under-Eye Patches,Review,6,84937,6134,400,725,7259,8.55
+v_0972,Skincare,Hydrating Serum,Tutorial,3,249631,14633,573,1889,17095,6.85
+v_0973,Skincare,Under-Eye Patches,GRWM,6,87342,6834,331,619,7784,8.91
+v_0974,Haircare,Heat Protectant,Routine,5,361101,26896,1568,2627,31091,8.61
+v_0975,Skincare,Hydrating Serum,GRWM,5,73894,6963,639,663,8265,11.18
+v_0976,Makeup,Tinted Moisturizer,Dupes,5,62948,5118,285,872,6275,9.97
+v_0977,Makeup,Tinted Moisturizer,Dupes,4,291736,13199,517,2263,15979,5.48
+v_0978,Makeup,Tubing Mascara,Tutorial,1,20497,917,58,103,1078,5.26
+v_0979,Makeup,Tinted Moisturizer,Review,6,2838487,109794,4358,9849,124001,4.37
+v_0980,Skincare,Exfoliating Toner,GRWM,4,119114,9656,518,843,11017,9.25
+v_0981,Haircare,Heat Protectant,Review,6,119980,7093,654,564,8311,6.93
+v_0982,Haircare,Hair Mask,GRWM,6,144730,6886,540,820,8246,5.7
+v_0983,Body Care,Body Oil,Dupes,2,839261,55536,2218,4401,62155,7.41
+v_0984,Makeup,Tubing Mascara,Dupes,3,204896,9757,592,1054,11403,5.57
+v_0985,Skincare,Under-Eye Patches,Tutorial,2,9076,496,22,91,609,6.71
+v_0986,Haircare,Rosemary Oil,Routine,1,453392,11709,523,1601,13833,3.05
+v_0987,Skincare,Under-Eye Patches,Routine,6,46950,2983,211,505,3699,7.88
+v_0988,Skincare,Barrier Cream,GRWM,6,84061,6356,430,567,7353,8.75
+v_0989,Skincare,Barrier Cream,Review,6,13863,1116,96,124,1336,9.64
+v_0990,Body Care,Whipped Scrub,Review,6,144938,10408,886,1837,13131,9.06
+v_0991,Makeup,Tinted Moisturizer,Dupes,4,31358,2004,102,236,2342,7.47
+v_0992,Body Care,Whipped Scrub,Dupes,4,83301,7091,643,1054,8788,10.55
+v_0993,Body Care,Body Butter,GRWM,6,50548,2422,161,454,3037,6.01
+v_0994,Skincare,Barrier Cream,Routine,4,893156,34123,1755,4702,40580,4.54
+v_0995,Haircare,Heat Protectant,Review,4,962162,55782,4984,6242,67008,6.96
+v_0996,Makeup,Cream Blush,Routine,2,77689,1488,54,192,1734,2.23
+v_0997,Makeup,Tinted Moisturizer,GRWM,5,79473,5639,388,438,6465,8.13
+v_0998,Skincare,Exfoliating Toner,Tutorial,5,45005,1700,133,143,1976,4.39
+v_0999,Haircare,Rosemary Oil,Dupes,5,307986,22125,1179,1627,24931,8.09
+v_1000,Skincare,Under-Eye Patches,Review,3,47687,1676,152,307,2135,4.48
