@@ -21,13 +21,14 @@ An end-to-end data analytics and visualization project exploring simulated TikTo
 - **Data Note:** Metrics are based on a simulated 1,000-row beauty dataset built for analytics practice and dashboard prototyping rather than live TikTok API pulls.
 - **Schema Reference:** See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for field types, thresholds, and simulation caveats.
 
-
 ## Repository Structure
 - `README.md` — Project overview, analytical takeaways, and dashboard documentation.
-- `dashboard_preview.png` — Exported widescreen preview of the Tableau dashboard.
-- `tiktok_beauty_dashboard.twb` — Tableau workbook XML definition (requires matching local/linked data source to refresh extracts).
 - `DATA_DICTIONARY.md` — Field definitions, metric rules, and dataset caveats.
-
+- `dashboard_preview.png` — Exported widescreen preview of the Tableau dashboard.
+- `tiktok_beauty_dashboard.twbx` — Packaged Tableau workbook with bundled data extract (recommended).
+- `tiktok_beauty_dashboard.twb` — Unpackaged Tableau workbook XML definition (kept for reference).
+- `analyze_tiktok_beauty.py` — Python data cleaning and analysis script.
+- `tiktok_beauty_data_cleaned.csv` — Cleaned 1,000-row dataset used for modeling and visualization.
 
 ## Tools & Stack
 - **Data Prep & Analysis:** Python (`pandas`), macOS Terminal / Jupyter workflow
@@ -39,7 +40,7 @@ An end-to-end data analytics and visualization project exploring simulated TikTo
 2. Click any content format bar (e.g., **GRWM** or **Dupes**) to cross-filter the category reach and product treemap views; click again to clear.
 3. Hover over treemap tiles to inspect category/product pairings alongside engagement and view metrics.
 
-## Next Steps / Planned Additions
-- [ ] Export and upload a packaged workbook (`.twbx`) so data extracts travel with the file.
-- [ ] Add the Python cleaning/EDA script and cleaned CSV (`1,000` rows) for full reproducibility.
-- [ ] Document limitations (simulated data, timeframe assumptions, creator-tier normalization).
+## Next Steps / Completed Milestones
+- [x] Export and upload a packaged workbook (`.twbx`) so data extracts travel with the file.
+- [x] Add the Python cleaning/EDA script (`analyze_tiktok_beauty.py`), cleaned CSV (`1,000` rows), and `DATA_DICTIONARY.md`.
+- [ ] Document additional limitations (timeframe assumptions, creator-tier normalization).
