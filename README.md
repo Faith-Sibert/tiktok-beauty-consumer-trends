@@ -35,7 +35,7 @@ An end-to-end data analytics and visualization project exploring simulated TikTo
 - **Version Control:** GitHub
 
 ## How to View & Interact
-1. Download `tiktok_beauty_dashboard.twb` and open it in Tableau Desktop or Tableau Public.
+1. Download `tiktok_beauty_dashboard.twbx` and open it in Tableau Desktop or Tableau Public.
 2. Click any content format bar (e.g., **GRWM** or **Dupes**) to cross-filter the category reach and product treemap views; click again to clear.
 3. Hover over treemap tiles to inspect category/product pairings alongside engagement and view metrics.
 
